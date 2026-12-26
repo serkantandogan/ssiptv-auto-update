@@ -221,9 +221,6 @@ https://live.artidijitalmedya.com/artidijital_diyartv/diyartv/playlist.m3u8
 #EXTINF:-1 group-title="Dini" tvg-id="DostTV.tr@SD" tvg-logo="https://dosttv.com/wp-content/uploads/2022/02/dost_logo.png" tvg-name="Dost TV (576p)",Dost TV (576p)
 #EXTGRP:Dini
 https://dost.stream.emsal.im/tv/live.m3u8
-#EXTINF:-1 group-title="Dini" tvg-id="LalegulTV.tr@SD" tvg-logo="https://i.imgur.com/wwCysFs.png" tvg-name="Lalegul TV (1080p)",Lalegul TV (1080p)
-#EXTGRP:Dini
-https://lbl.netmedya.net/hls/lalegultv.m3u8
 #EXTINF:-1 group-title="Dini" tvg-id="ThaqalaynTV.tr@SD" tvg-logo="https://i.imgur.com/u02FSgI.png" tvg-name="Thaqalayn TV (480p)",Thaqalayn TV (480p)
 #EXTGRP:Dini
 http://62.60.207.173:8080/hls/thaqalayn/index.m3u8
@@ -272,9 +269,6 @@ https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u
 #EXTINF:-1 group-title="Genel" tvg-id="ArasTV.tr@SD" tvg-logo="https://i.imgur.com/JsDCyWG.png" tvg-name="Aras TV (576p) [Not 24/7]",Aras TV (576p) [Not 24/7]
 #EXTGRP:Genel
 http://1.rtmp.org/tv217/yayin.stream/playlist.m3u8
-#EXTINF:-1 group-title="Genel" tvg-id="ATV.tr@SD" tvg-logo="https://i.imgur.com/HyVUwFC.png" tvg-name="ATV (Turkiye) (1080p)",ATV (Turkiye) (1080p)
-#EXTGRP:Genel
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
 #EXTINF:-1 group-title="Genel" tvg-id="ATVAlanya.tr@SD" tvg-logo="https://i.imgur.com/bUwarR0.png" tvg-name="ATV Alanya (1080p)",ATV Alanya (1080p)
 #EXTGRP:Genel
 https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8
@@ -314,6 +308,9 @@ https://live.artidijitalmedya.com/artidijital_estv/estv/playlist.m3u8
 #EXTINF:-1 group-title="Genel" tvg-id="ETVKayseri.tr@SD" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_msPtG6zfPKIJIIdvG4dehXLoVoXcHM2-2HL9YxsNYzGQ=s512-c-k-c0x00ffffff-no-rj" tvg-name="ETV Kayseri (720p)",ETV Kayseri (720p)
 #EXTGRP:Genel
 https://live.artidijitalmedya.com/artidijital_etv/etv/playlist.m3u8
+#EXTINF:-1 group-title="Genel" tvg-id="ETVManisa.tr@SD" tvg-logo="https://i.ibb.co/QKXtdkz/sOd3INg.png" tvg-name="ETV Manisa (1080p) [Not 24/7]",ETV Manisa (1080p) [Not 24/7]
+#EXTGRP:Genel
+https://edge.taksimbilisim.com/manisaetv/bant1/playlist.m3u8
 #EXTINF:-1 group-title="Genel" tvg-id="EuroD.tr@SD" tvg-logo="https://i.imgur.com/x9kHsXo.png" tvg-name="Euro D (720p)",Euro D (720p)
 #EXTGRP:Genel
 https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
@@ -395,9 +392,6 @@ https://api-tv33.yayin.com.tr/ordubeltv/video.m3u8
 #EXTINF:-1 group-title="Genel" tvg-id="On4TV.tr@SD" tvg-logo="https://i.imgur.com/qGRa1KI.png" tvg-name="On4 TV (1080p)",On4 TV (1080p)
 #EXTGRP:Genel
 https://live.artidijitalmedya.com/artidijital_on4tv/on4tv/playlist.m3u8
-#EXTINF:-1 group-title="Genel" tvg-id="PatiTV.tr@SD" tvg-logo="https://patitv.com.tr/wp-content/themes/pati-tv/assets/img/logo-240.png" tvg-name="Pati TV (1080p)",Pati TV (1080p)
-#EXTGRP:Genel
-https://patitv.radyotelekomtv.com:3958/live/patitvlive.m3u8
 #EXTINF:-1 group-title="Genel" tvg-id="PowerTV.tr@SD" tvg-logo="https://i.imgur.com/XSL1gd7.png" tvg-name="Power TV (Turkiye) (1080p)",Power TV (Turkiye) (1080p)
 #EXTGRP:Genel
 https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8
@@ -725,9 +719,6 @@ https://amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk-apopw.amagi.tv/
 #EXTINF:-1 group-title="Dünya Kanalları / Belgesel" tvg-id="LuckyDog.us@SD" tvg-logo="https://i.imgur.com/1j4gwL3.png" tvg-name="Lucky Dog (720p)",Lucky Dog (720p)
 #EXTGRP:Dünya Kanalları / Belgesel
 https://d3j95sejv6mybj.cloudfront.net/Lucky_Dog.m3u8
-#EXTINF:-1 group-title="Dünya Kanalları / Belgesel" tvg-id="M3UWorld4K.bd@HD" tvg-logo="https://i.imgur.com/9V6lrgV.png" tvg-name="M3U World 4K (1080p)",M3U World 4K (1080p)
-#EXTGRP:Dünya Kanalları / Belgesel
-https://m3uworld4k.paid4k.workers.dev/index.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Belgesel" tvg-id="MagellanTVNow.us@SD" tvg-logo="https://i.imgur.com/gEraSp5.png" tvg-name="MagellanTV Now (1080p)",MagellanTV Now (1080p)
 #EXTGRP:Dünya Kanalları / Belgesel
 https://amg00376-magellan-amg00376c5-samsung-au-1708.playouts.now.amagi.tv/playlist/amg00376-magellantv-magellantvnowww-samsungau/playlist.m3u8
@@ -1373,6 +1364,9 @@ https://6prlive.akamaized.net/hls/live/2033806/6PR/index.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="7Info.ci@SD" tvg-logo="https://i.imgur.com/jcl1nNR.png" tvg-name="7 Info (1080p)",7 Info (1080p)
 #EXTGRP:Dünya Kanalları / Haber
 https://stream.7info.net/live/7info/index.m3u8
+#EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="92NewsHD.pk@SD" tvg-logo="https://i.imgur.com/eqKrL9S.png" tvg-name="92 News HD (720p)",92 News HD (720p)
+#EXTGRP:Dünya Kanalları / Haber
+http://92news.vdn.dstreamone.net/92newshd/92hd/playlist.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="99TV.in@SD" tvg-logo="https://i.imgur.com/dZA4gel.png" tvg-name="99TV (720p)",99TV (720p)
 #EXTGRP:Dünya Kanalları / Haber
 https://cdn.pishow.tv/ott/live/1211/master.m3u8
@@ -1493,9 +1487,6 @@ https://cdn-euronews.akamaized.net/live/eds/africanews-fr/25050/index.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="AfrikInfoTV.gn@SD" tvg-logo="https://i.imgur.com/hz2LOD8.jpeg" tvg-name="Afrik Info TV",Afrik Info TV
 #EXTGRP:Dünya Kanalları / Haber
 https://kali.vdopanel.com:3119/hybrid/play.m3u8
-#EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="AJNetNews.in@SD" tvg-logo="https://i.imgur.com/DT9VB1Q.png" tvg-name="AJ Net News (576p)",AJ Net News (576p)
-#EXTGRP:Dünya Kanalları / Haber
-http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="AKDCalcuttaNews.in@SD" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Calcutta%20News.png" tvg-name="AKD Calcutta News (1080p)",AKD Calcutta News (1080p)
 #EXTGRP:Dünya Kanalları / Haber
 https://live.legitpro.co.in/cnnnews/index.m3u8
@@ -1688,6 +1679,9 @@ https://v2.tustreaming.cl/atacamanoticias/index.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="AtlanticoTelevision.es@HD" tvg-logo="https://i.imgur.com/JB5QkAw.png" tvg-name="Atlantico Television (1080p)",Atlantico Television (1080p)
 #EXTGRP:Dünya Kanalları / Haber
 https://live.atlanticotelevision.com/hls/hi/index.m3u8
+#EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="ATVPlus.pe@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/56/ATV%2B_logo_2020.png" tvg-name="ATV+ (1080p)",ATV+ (1080p)
+#EXTGRP:Dünya Kanalları / Haber
+http://190.93.224.42/ATV-PLUS/index.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="AwaazIndiaTV.in@SD" tvg-logo="https://i.imgur.com/eKQs51V.png" tvg-name="Awaaz India TV (720p) [Not 24/7]",Awaaz India TV (720p) [Not 24/7]
 #EXTGRP:Dünya Kanalları / Haber
 https://awaazindia.livebox.co.in/AwaazIndaTVhls/Live.m3u8
@@ -1754,9 +1748,6 @@ https://stream.ottlive.co.in/bharatexpress/index.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="Bharat24.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s142710_ld_h15_aa.png?lock=720x540" tvg-name="Bharat24 (1080p)",Bharat24 (1080p)
 #EXTGRP:Dünya Kanalları / Haber
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/2774c390ad884e06a7b0257c8489e23d/index.m3u8
-#EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="BHIChannel.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/BHI.png" tvg-name="BHI Channel (720p)",BHI Channel (720p)
-#EXTGRP:Dünya Kanalları / Haber
-https://server.livelegitpro.in/bhichannel/bhichannel/index.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="BIGTV.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Big_TV.png" tvg-name="BIG TV (1080p)",BIG TV (1080p)
 #EXTGRP:Dünya Kanalları / Haber
 https://stream.ottlive.co.in/bigtv/index.m3u8
@@ -1865,9 +1856,6 @@ https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="CCTV13.cn@SD" tvg-logo="https://i.imgur.com/6MTar6J.png" tvg-name="CCTV-13 (720p)",CCTV-13 (720p)
 #EXTGRP:Dünya Kanalları / Haber
 http://74.91.26.218:82/live/cctv13hd.m3u8
-#EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="CCTV13.cn@HD" tvg-logo="https://i.imgur.com/6MTar6J.png" tvg-name="CCTV-13 HD (1080p)",CCTV-13 HD (1080p)
-#EXTGRP:Dünya Kanalları / Haber
-http://go.bkpcp.top/mg/cctv13
 #EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="CGTN.cn@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/CGTN.svg/960px-CGTN.svg.png" tvg-name="CGTN (1080p)",CGTN (1080p)
 #EXTGRP:Dünya Kanalları / Haber
 https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
@@ -1883,9 +1871,6 @@ https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFX
 #EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="CGTNSpanish.cn@SD" tvg-logo="https://i.imgur.com/Poz3xfi.png" tvg-name="CGTN Spanish (1080p)",CGTN Spanish (1080p)
 #EXTGRP:Dünya Kanalları / Haber
 https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8
-#EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="ChangshaNewsChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/csxwpd.jpg" tvg-name="Changsha News Channel",Changsha News Channel
-#EXTGRP:Dünya Kanalları / Haber
-https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8?auth_key=1827562249-0-0-3d20ddee1ec840d7460ac6e3a9cb32e2&extra_key=fOKBT4wd6Ly9yyWc2DnUZK9Ki3jOG8lMk2JyW3IB3Vw2Qz0n2GmuEDSAwOXwT1MQep7g8bjXc48HDDQRGQYbrCBTwhc3JvN3RvVVvNll6R0V0XR8XapWcdErfz_T8Oen711krdRrOjqh-TsA5tzmoGXmgSo1mGkqM6UUtZsAilo
 #EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="Channel24.ua@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/24_Group_Ukraine_04.png/960px-24_Group_Ukraine_04.png" tvg-name="Channel 24 (Ukraine) (1080p)",Channel 24 (Ukraine) (1080p)
 #EXTGRP:Dünya Kanalları / Haber
 https://streamvideol1.luxnet.ua/news24/smil:news24.stream.smil/playlist.m3u8
@@ -1916,6 +1901,9 @@ http://play1-qk.nmtv.cn/live/1735546697341033.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="ChuxiongNewsChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/chuxiongtv.jpg" tvg-name="Chuxiong News Channel [Not 24/7]",Chuxiong News Channel [Not 24/7]
 #EXTGRP:Dünya Kanalları / Haber
 http://hwapi.yntv.net/ew265l/848y54.m3u8
+#EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="CitricoTV.do@SD" tvg-logo="https://enhd.ar/wp-content/uploads/2022/01/0e4a83fc-ba5b-4f26-a333-31f8bd544bcb-300x260.jpeg" tvg-name="Citrico TV (480p) [Not 24/7]",Citrico TV (480p) [Not 24/7]
+#EXTGRP:Dünya Kanalları / Haber
+https://edge.essastream.com/citricotv/playlist.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="CityNewsCalgary.ca@SD" tvg-logo="https://m.media-amazon.com/images/I/51Icdznow+L.png" tvg-name="CityNews Calgary (720p)",CityNews Calgary (720p)
 #EXTGRP:Dünya Kanalları / Haber
 https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/master.m3u8
@@ -1940,9 +1928,6 @@ https://legitpro.co.in/cnews/cnews/index.fmp4.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="CNEWSPRIME.fr@HD" tvg-logo="https://www.cnews.fr/themes/cnews/img/cnews-prime.png" tvg-name="CNEWS PRIME (1080p)",CNEWS PRIME (1080p)
 #EXTGRP:Dünya Kanalları / Haber
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-prime-dm.m3u8
-#EXTINF:-1 group-title="Dünya Kanalları / Haber" http-referrer="https://www.centraldenoticiasmadariaga.com" tvg-id="CNMNoticias.ar@HD" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipOfjOsgYjfzWaarTq3FyCax0aSsjE5ThltqqmLcb3Li79VQB_5BMcuUFuW9hebT1B2ikiMuaoZ_Q-bGYY-bTxmRd_ArkfNbSz5PvfKtD4qBVJz5Ty5YrRCotTiEKP4KMR9R8KJJFc1mcwtQ3KToS6CdBz5bqz44rEqkMR6it-pfAM3ghJvT1Y_lISvom-/s1600/Sin%20t%C3%ADtulo-1.png" tvg-name="CNM Noticias (720p)",CNM Noticias (720p)
-#EXTGRP:Dünya Kanalları / Haber
-https://vivo.solumedia.com:19360/moreno953/moreno953.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="CNNenEspanol.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg/960px-Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg.png" tvg-name="CNN en Espanol (1080p)",CNN en Espanol (1080p)
 #EXTGRP:Dünya Kanalları / Haber
 https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8
@@ -2078,18 +2063,12 @@ http://edge02.cdn.omxx.net/live/ar/dz/xx/echoruk_news/index.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="EcotelTV.ec@SD" tvg-logo="https://i.imgur.com/pVlZUSV.png" tvg-name="Ecotel TV (720p)",Ecotel TV (720p)
 #EXTGRP:Dünya Kanalları / Haber
 https://ecoteltv.streamseguro.com:5443/LiveApp/streams/streaming.m3u8
-#EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="EgnatiaTV.gr@SD" tvg-logo="https://i.imgur.com/zuyYIca.png" tvg-name="Egnatia TV (576p)",Egnatia TV (576p)
-#EXTGRP:Dünya Kanalları / Haber
-https://video.streams.ovh:1936/egnatiatv/egnatiatv/index.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="EkamraBharatOdia.in@SD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Ekamra_Bharat_Odia.png" tvg-name="Ekamra Bharat Odia (400p)",Ekamra Bharat Odia (400p)
 #EXTGRP:Dünya Kanalları / Haber
 https://live.ekamraott.com/bharat/bharat/index.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="EkusheyTV.bd@SD" tvg-logo="https://i.imgur.com/lRpkGHj.png" tvg-name="Ekushey TV (480p)",Ekushey TV (480p)
 #EXTGRP:Dünya Kanalları / Haber
 https://ekusheyserver.com/etvlivesn.m3u8
-#EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="ElCentroTV.cl@SD" tvg-logo="https://i.imgur.com/2KqGHvA.png" tvg-name="El Centro TV (720p)",El Centro TV (720p)
-#EXTGRP:Dünya Kanalları / Haber
-https://v1.tustreaming.cl/diarioelcentrotv/index.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Haber" http-user-agent="Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" tvg-id="ElConfidencialTV.es@SD" tvg-logo="https://i.imgur.com/W2Qqz2F.png" tvg-name="El Confidencial TV (1080p)",El Confidencial TV (1080p)
 #EXTGRP:Dünya Kanalları / Haber
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-bmo0niz694whx.m3u8
@@ -2108,6 +2087,9 @@ https://tv.elyssatv.com/live/master.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="EnnaharTV.dz@SD" tvg-logo="https://i.imgur.com/C0TCA1s.png" tvg-name="Ennahar TV (1080p)",Ennahar TV (1080p)
 #EXTGRP:Dünya Kanalları / Haber
 http://edge02.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8
+#EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="ERTNews.gr@HD" tvg-logo="https://i.imgur.com/HXbsPfB.png" tvg-name="ERT News HD (1080p)",ERT News HD (1080p)
+#EXTGRP:Dünya Kanalları / Haber
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/default/index.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="EspaceTV.gn@SD" tvg-logo="https://i.imgur.com/R5tbzFI.png" tvg-name="Espace TV (1080p)",Espace TV (1080p)
 #EXTGRP:Dünya Kanalları / Haber
 https://edge11.vedge.infomaniak.com/livecast/ik:espacetv/manifest.m3u8
@@ -2288,6 +2270,9 @@ https://cdn.haititivi.com/website/haitinews/index.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="HalabTodayTV.sy@SD" tvg-logo="https://pbs.twimg.com/profile_images/1779495135841075200/aPINrLwe_400x400.png" tvg-name="Halab Today TV (1080p)",Halab Today TV (1080p)
 #EXTGRP:Dünya Kanalları / Haber
 https://halabtoday-live.lg.mncdn.com/halabtoday/livestream/playlist.m3u8
+#EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="HamdardTV.ca@SD" tvg-logo="https://i.ibb.co/JcD2xck/logo-hamda.png" tvg-name="Hamdard TV (1080p)",Hamdard TV (1080p)
+#EXTGRP:Dünya Kanalları / Haber
+https://tv.hamdardtv.com/hamdard/index.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="HarKhabar.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_HARKHABAR/images/LOGO_HD/LOGO_HD_image.png" tvg-name="Har Khabar (576p)",Har Khabar (576p)
 #EXTGRP:Dünya Kanalları / Haber
 https://samitaorigin.tangotv.in/HARKHABAR/SAMITAORIGIN/index.m3u8
@@ -2447,15 +2432,9 @@ https://cdn.pishow.tv/ott/live/1469/master.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="KalaignarSeithigal.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s143769_ld_h15_aa.png?lock=720x540" tvg-name="Kalaignar Seithigal (576p)",Kalaignar Seithigal (576p)
 #EXTGRP:Dünya Kanalları / Haber
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/KalaignarSeithigal.m3u8
-#EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="KalingaTV.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_KALINGA_TV/images/LOGO_HD/image.png" tvg-name="Kalinga TV (720p)",Kalinga TV (720p)
-#EXTGRP:Dünya Kanalları / Haber
-https://server.thelegitpro.in/kalingatv/kalingatv/index.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="KanakNews.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_KANAK_NEWS/images/LOGO_HD/image.png" tvg-name="Kanak News (576p)",Kanak News (576p)
 #EXTGRP:Dünya Kanalları / Haber
 https://d1msejlow1t3l4.cloudfront.net/fta/kanaknews/playlist.m3u8
-#EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="KannurVision.in@SD" tvg-logo="https://i.imgur.com/FCXqPer.png" tvg-name="Kannur Vision (1080p)",Kannur Vision (1080p)
-#EXTGRP:Dünya Kanalları / Haber
-https://stream.logichost.in/kannurvision/live/playlist.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="KapazTV.az@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/az/thumb/3/3e/K%C9%99p%C9%99z_TV_%282019-h.h.%29.png/500px-K%C9%99p%C9%99z_TV_%282019-h.h.%29.png" tvg-name="Kapaz TV [Geo-blocked]",Kapaz TV [Geo-blocked]
 #EXTGRP:Dünya Kanalları / Haber
 http://85.132.78.122:8050/hls/stream/index.m3u8
@@ -2519,6 +2498,9 @@ https://dai.google.com/linear/hls/event/oYQGDqEGTmGdHE_fz9oLlg/master.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="LCI.fr@SD" tvg-logo="https://i.imgur.com/DED8EXs.png" tvg-name="LCI (1080p)",LCI (1080p)
 #EXTGRP:Dünya Kanalları / Haber
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/lci/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="LeMondeen24h.cd@SD" tvg-logo="https://i.imgur.com/2igwi7g.png" tvg-name="Le Monde en 24h",Le Monde en 24h
+#EXTGRP:Dünya Kanalları / Haber
+https://stream.berosat.live/hls/monde24h-tv-index/monde24h-tv-index.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="LencaTV.hn@SD" tvg-logo="https://i.imgur.com/fc5IHSy.png" tvg-name="Lenca TV (720p) [Not 24/7]",Lenca TV (720p) [Not 24/7]
 #EXTGRP:Dünya Kanalları / Haber
 https://lencatelevision.com/hls/stream.m3u8
@@ -2912,6 +2894,9 @@ http://amaru.dyndns.org:8870/1.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Haber" http-referrer="https://server.thelegitpro.in/northeastlive/northeastlive/embed.html" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0" tvg-id="NortheastLive.in@HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NORTH_EAST_LIVE/images/LOGO_HD/image.png" tvg-name="Northeast Live (720p)",Northeast Live (720p)
 #EXTGRP:Dünya Kanalları / Haber
 https://server.thelegitpro.in/northeastlive/northeastlive/index.fmp4.m3u8
+#EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="Noticias16.do@SD" tvg-logo="" tvg-name="Noticias 16 (720p) [Not 24/7]",Noticias 16 (720p) [Not 24/7]
+#EXTGRP:Dünya Kanalları / Haber
+https://edge.essastream.com/noticias16/playlist.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="NoticiasRCN.co@SD" tvg-logo="https://i.imgur.com/FMX4QCM.png" tvg-name="Noticias RCN (720p)",Noticias RCN (720p)
 #EXTGRP:Dünya Kanalları / Haber
 https://jmp2.uk/plu-67d9b0ebc290c9499046e88f.m3u8
@@ -3101,9 +3086,6 @@ https://mumt04.tangotv.in/m18aqlK4RAJNEWSMALAYALAM/index.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="RajNewsTelugu.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RAJ_NEWS_TELUGU/images/LOGO_HD/image.png" tvg-name="Raj News Telugu (576p)",Raj News Telugu (576p)
 #EXTGRP:Dünya Kanalları / Haber
 https://cdn.pishow.tv/ott/live/279/master.m3u8
-#EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="RCVTV.hn@SD" tvg-logo="https://i.imgur.com/0TEeEFG.jpg" tvg-name="RCV TV (712p)",RCV TV (712p)
-#EXTGRP:Dünya Kanalları / Haber
-https://59d39900ebfb8.streamlock.net/rcv/rcv/playlist.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="RDN.do@SD" tvg-logo="https://i.imgur.com/x02CGSW.png" tvg-name="RDN (1080p) [Not 24/7]",RDN (1080p) [Not 24/7]
 #EXTGRP:Dünya Kanalları / Haber
 https://edge.essastream.com/rdntv/tracks-v1a1/mono.m3u8
@@ -3338,9 +3320,6 @@ https://mblenmain01.telesur.ultrabase.net/mblivev3/480p/playlist.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="Telesur.ve@EnglishHD" tvg-logo="https://i.imgur.com/P50VjRX.png" tvg-name="Telesur English HD (1080p)",Telesur English HD (1080p)
 #EXTGRP:Dünya Kanalları / Haber
 https://mblenmain01.telesur.ultrabase.net/mblivev3/hd/playlist.m3u8
-#EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="Telesur.ve@HD" tvg-logo="https://i.imgur.com/P50VjRX.png" tvg-name="Telesur HD (1080p)",Telesur HD (1080p)
-#EXTGRP:Dünya Kanalları / Haber
-https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="TelevisiondelEste.do@SD" tvg-logo="https://i.imgur.com/mmjbcGr.png" tvg-name="Television del Este (1080p) [Not 24/7]",Television del Este (1080p) [Not 24/7]
 #EXTGRP:Dünya Kanalları / Haber
 https://edge.essastream.com/televisiondeleste/tracks-v1a1/mono.m3u8
@@ -3374,9 +3353,6 @@ https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/a5ee7c4e7a2a4b15a22a3bcf523b9776/in
 #EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="TimesNowNavbharat.in@HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TIMES_NOW_NAVBHARAT_HD/images/LOGO_HD/image.png" tvg-name="Times Now Navbharat HD (1080p)",Times Now Navbharat HD (1080p)
 #EXTGRP:Dünya Kanalları / Haber
 https://yupprestreamliveus.akamaized.net/v1/vglive-sk-717514/main.m3u8
-#EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="TNPNews.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TNP_News.png" tvg-name="TNP News (1080p)",TNP News (1080p)
-#EXTGRP:Dünya Kanalları / Haber
-https://server.thelegitpro.in/tnpnews/tnpnews/index.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="TOIGlobal.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/npnhm84gz9.png" tvg-name="TOI Global (1080p)",TOI Global (1080p)
 #EXTGRP:Dünya Kanalları / Haber
 https://live.sli.ke/live/npnhm84gz9/master.m3u8
@@ -3413,6 +3389,9 @@ https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8
 #EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="TVJadran.hr@SD" tvg-logo="https://i.imgur.com/UWMHnOG.png" tvg-name="TV Jadran (720p) [Not 24/7]",TV Jadran (720p) [Not 24/7]
 #EXTGRP:Dünya Kanalları / Haber
 https://tvjadran.stream.agatin.hr:3412/live/tvjadranlive.m3u8
+#EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="TVPeruNoticias.pe@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/TV_Per%C3%BA_Noticias_-_2019_logo.png/960px-TV_Per%C3%BA_Noticias_-_2019_logo.png" tvg-name="TV Peru Noticias (1080p)",TV Peru Noticias (1080p)
+#EXTGRP:Dünya Kanalları / Haber
+http://190.93.224.42/TV-PERU-NOTICIAS/index.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Haber" tvg-id="TVPunjab.ca@SD" tvg-logo="https://en.tvpunjab.com/storage/2022/03/logo-2022.png" tvg-name="TV Punjab (720p) [Geo-blocked]",TV Punjab (720p) [Geo-blocked]
 #EXTGRP:Dünya Kanalları / Haber
 https://932y483pdjv8-hls-live.5centscdn.com/stream/deb10bae362f810630ec3abedcae5894.sdp/playlist.m3u8
@@ -3614,6 +3593,9 @@ https://server.zillarbarta.com/zillarbarta/index.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Kültür" tvg-id="AlSafwa.ae@SD" tvg-logo="https://i.imgur.com/bMk4O5E.png" tvg-name="Al Safwa (540p)",Al Safwa (540p)
 #EXTGRP:Dünya Kanalları / Kültür
 http://edge02.cdn.omxx.net/live/ar/ae/osn/safwah/index.m3u8
+#EXTINF:-1 group-title="Dünya Kanalları / Kültür" tvg-id="AlternaTV.ar@SD" tvg-logo="https://tv.alterna.ar/alternatv.png" tvg-name="AlternaTV (720p) [Not 24/7]",AlternaTV (720p) [Not 24/7]
+#EXTGRP:Dünya Kanalları / Kültür
+https://tv.alterna.ar/web/live.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Kültür" tvg-id="AnimationVideoPhotoWebTV.fr@HD" tvg-logo="https://direct.animationvideophoto.fr/logo/logo-webtv.png" tvg-name="AnimationVideoPhoto WebTV (720p)",AnimationVideoPhoto WebTV (720p)
 #EXTGRP:Dünya Kanalları / Kültür
 https://direct.animationvideophoto.fr/avptv/auto/index.m3u8
@@ -3674,9 +3656,6 @@ http://edge02.cdn.omxx.net/live/ar/ma/xx/tele_maroc/index.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Kültür" tvg-id="UMSATVULP.bo@SD" tvg-logo="https://tvu.umsa.bo/documents/780216/12171558/logo+tvu+icon.png/4367e79e-4541-d340-0e82-3943b73e7b18?t=1747686917412" tvg-name="UMSA TVU LP (720p)",UMSA TVU LP (720p)
 #EXTGRP:Dünya Kanalları / Kültür
 https://edge.enhdtv.com/8190/index.m3u8
-#EXTINF:-1 group-title="Dünya Kanalları / Kültür" tvg-id="VinhLongTV4.vn@SD" tvg-logo="https://i.imgur.com/ARhIkvR.png" tvg-name="Vinh Long TV 4 (720p)",Vinh Long TV 4 (720p)
-#EXTGRP:Dünya Kanalları / Kültür
-https://dethich.pw/thvl4/index.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Kültür" tvg-id="YES.mv@SD" tvg-logo="https://i.imgur.com/HARIGQl.png" tvg-name="YES",YES
 #EXTGRP:Dünya Kanalları / Kültür
 https://customer-ujex1meek7koqd9x.cloudflarestream.com/4f0b316cdb0fbb7f8ca93860ed11d38b/manifest/video.m3u8
@@ -3785,6 +3764,9 @@ https://master.tucableip.com/audiokisstv/index.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Müzik" tvg-id="AvangTV.us@SD" tvg-logo="https://i.imgur.com/3I1n7fO.png" tvg-name="Avang TV (1080p)",Avang TV (1080p)
 #EXTGRP:Dünya Kanalları / Müzik
 https://hls.avang.live/hls/stream.m3u8
+#EXTINF:-1 group-title="Dünya Kanalları / Müzik" tvg-id="AzaharesRadiovisualMultimedia.ar@SD" tvg-logo="https://i.imgur.com/g1BFoSs.png" tvg-name="Azahares Radiovisual Multimedia (720p)",Azahares Radiovisual Multimedia (720p)
+#EXTGRP:Dünya Kanalları / Müzik
+https://streamyes.alsolnet.com/azaharesfm/live/playlist.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Müzik" tvg-id="B4UMusic.in@India" tvg-logo="https://dtil.tmsimg.com/assets/s158141_ld_h15_aa.png?lock=720x540" tvg-name="B4U Music (576p)",B4U Music (576p)
 #EXTGRP:Dünya Kanalları / Müzik
 http://163.61.226.31:9981/stream/channelid/494430938?profile=pass
@@ -4061,6 +4043,9 @@ https://funradiovisionhd.vedge.infomaniak.com/livecast/ik:funradiovisionhd/manif
 #EXTINF:-1 group-title="Dünya Kanalları / Müzik" tvg-id="FUSIONTV.mq@SD" tvg-logo="https://i.imgur.com/WMrYEgH.png" tvg-name="FUSION TV (1080p)",FUSION TV (1080p)
 #EXTGRP:Dünya Kanalları / Müzik
 https://edge20.vedge.infomaniak.com/livecast/ik:fusiontv/manifest.m3u8
+#EXTINF:-1 group-title="Dünya Kanalları / Müzik" tvg-id="GalacticaTV.pe@SD" tvg-logo="https://i.imgur.com/byL1zCV.jpeg" tvg-name="Galactica TV",Galactica TV
+#EXTGRP:Dünya Kanalları / Müzik
+https://stream.neux.site/memfs/e3f59eec-6b93-45e1-a2ab-c82381c2a9ec.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Müzik" tvg-id="GenialTV.cl@SD" tvg-logo="https://i.imgur.com/uBC8e96.png" tvg-name="Genial TV (720p)",Genial TV (720p)
 #EXTGRP:Dünya Kanalları / Müzik
 https://v1.tustreaming.cl/genialtv/index.m3u8
@@ -4142,6 +4127,9 @@ https://s2.tvdatta.com:3753/hybrid/play.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Müzik" tvg-id="Insync.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Insync.png" tvg-name="Insync (576p)",Insync (576p)
 #EXTGRP:Dünya Kanalları / Müzik
 https://d1msejlow1t3l4.cloudfront.net/fta/insync/playlist.m3u8
+#EXTINF:-1 group-title="Dünya Kanalları / Müzik" tvg-id="INTVAustralia.au@SD" tvg-logo="https://i.imgur.com/1nJl0Pv.png" tvg-name="INTV Australia (720p)",INTV Australia (720p)
+#EXTGRP:Dünya Kanalları / Müzik
+http://tv1.intv.mk:1935/live/intv/index.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Müzik" tvg-id="IQChannel.cr@SD" tvg-logo="https://i.imgur.com/hwuaomt.png" tvg-name="IQ Channel (720p)",IQ Channel (720p)
 #EXTGRP:Dünya Kanalları / Müzik
 https://rtmp.info/iqtv/envivo/playlist.m3u8
@@ -4223,9 +4211,6 @@ https://eu1.servers10.com:8081/8068/index.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Müzik" tvg-id="LaTop1029.hn@SD" tvg-logo="https://i.imgur.com/ZqwLPag.jpg" tvg-name="La Top 102.9 (720p)",La Top 102.9 (720p)
 #EXTGRP:Dünya Kanalları / Müzik
 https://59d39900ebfb8.streamlock.net/top102/top102/playlist.m3u8
-#EXTINF:-1 group-title="Dünya Kanalları / Müzik" tvg-id="LaTop1077.hn@SD" tvg-logo="https://i.imgur.com/vgHhh1W.jpg" tvg-name="La Top 107.7 (720p)",La Top 107.7 (720p)
-#EXTGRP:Dünya Kanalları / Müzik
-https://59d39900ebfb8.streamlock.net/top107/top107/playlist.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Müzik" tvg-id="LaX.pr@SD" tvg-logo="https://i.imgur.com/i2GnQTq.png" tvg-name="La-X (720p)",La-X (720p)
 #EXTGRP:Dünya Kanalları / Müzik
 https://stream.eleden.com/livelax/ngrp:livelax_all/playlist.m3u8
@@ -4340,18 +4325,12 @@ http://190.60.41.52:25000/play/a055/index.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Müzik" tvg-id="MessatidaTV.gr@SD" tvg-logo="https://i.imgur.com/WEYrIrC.png" tvg-name="Messatida TV (720p)",Messatida TV (720p)
 #EXTGRP:Dünya Kanalları / Müzik
 https://rtmp.streams.ovh:8081/mtv/index.m3u8
-#EXTINF:-1 group-title="Dünya Kanalları / Müzik" tvg-id="MetaleitorTV.us@SD" tvg-logo="https://new.opencaster.com/uploads/logos/logo_14_1752798826.png" tvg-name="Metaleitor TV",Metaleitor TV
-#EXTGRP:Dünya Kanalları / Müzik
-https://vs20.live.opencaster.com/metaleitortv_423d3342/index.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Müzik" tvg-id="MetropoliMediosTV.ec@SD" tvg-logo="https://i.imgur.com/yID5T2S.jpg" tvg-name="Metropoli Medios TV (720p)",Metropoli Medios TV (720p)
 #EXTGRP:Dünya Kanalları / Müzik
 https://eu1.servers10.com:8081/8214/index.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Müzik" tvg-id="MetropolitanadelCuzco.pe@SD" tvg-logo="https://i.imgur.com/0B04qgM.png" tvg-name="Metropolitana del Cuzco (768p)",Metropolitana del Cuzco (768p)
 #EXTGRP:Dünya Kanalları / Müzik
 https://video1.earthcam.com/myearthcam/075ff02f78c35af55564cf3af3b3f750.flv/playlist.m3u8
-#EXTINF:-1 group-title="Dünya Kanalları / Müzik" tvg-id="Mezzo.fr@SD" tvg-logo="https://i.imgur.com/auNdGeW.png" tvg-name="Mezzo (1080p)",Mezzo (1080p)
-#EXTGRP:Dünya Kanalları / Müzik
-http://edge02.cdn.omxx.net/live/fr/fr/unit/mezzo/index.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Müzik" tvg-id="mfm.lb@HD" tvg-logo="https://www.mtv.com.lb/images/header/mfm-logo.svg" tvg-name="mfm (1080p)",mfm (1080p)
 #EXTGRP:Dünya Kanalları / Müzik
 https://hms.pfs.gdn/hms/v1/broadcast/hlmvmp2hfriode891/playlist.m3u8
@@ -4772,6 +4751,9 @@ https://00ff00.latnet.media/edge/swh_tv.smil/playlist.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Müzik" tvg-id="RadioTeleHit.ht@SD" tvg-logo="https://i.ibb.co/Gt2QDgf/cropped-transparent2-103x70.png" tvg-name="Radio Tele Hit (480p)",Radio Tele Hit (480p)
 #EXTGRP:Dünya Kanalları / Müzik
 https://59d39900ebfb8.streamlock.net/RadioTelehit/RadioTelehit/playlist.m3u8
+#EXTINF:-1 group-title="Dünya Kanalları / Müzik" tvg-id="RadioTropical.pe@SD" tvg-logo="https://i.imgur.com/TBPVOBI.png" tvg-name="Radio Tropical (480p) [Not 24/7]",Radio Tropical (480p) [Not 24/7]
+#EXTGRP:Dünya Kanalları / Müzik
+https://videoserver.tmcreativos.com:19360/raditropical/raditropical.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Müzik" tvg-id="RadioZeta.it@SD" tvg-logo="https://i.imgur.com/K2xLMin.png" tvg-name="Radio Zeta (1080p)",Radio Zeta (1080p)
 #EXTGRP:Dünya Kanalları / Müzik
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S9346184/XEx1LqlYbNic/playlist_video.m3u8
@@ -5282,9 +5264,6 @@ https://59ef525c24caa.streamlock.net/videotour/videotour/playlist.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Müzik" tvg-id="VijayTakkar.in@APAC" tvg-logo="https://dtil.tmsimg.com/assets/s144078_ld_h15_aa.png?lock=720x540" tvg-name="Vijay Takkar APAC (1080p)",Vijay Takkar APAC (1080p)
 #EXTGRP:Dünya Kanalları / Müzik
 https://tglmp01.akamaized.net/out/v1/c1071012b73f4f189b202e1529e8f802/manifest.mpd
-#EXTINF:-1 group-title="Dünya Kanalları / Müzik" tvg-id="VintageMusic.cr@SD" tvg-logo="https://i.imgur.com/KImqYnN.jpeg" tvg-name="Vintage Music (720p)",Vintage Music (720p)
-#EXTGRP:Dünya Kanalları / Müzik
-https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Müzik" tvg-id="VisionBeats.in@SD" tvg-logo="https://i.imgur.com/lxR5FKh.png" tvg-name="Vision Beats (720p)",Vision Beats (720p)
 #EXTGRP:Dünya Kanalları / Müzik
 http://a-edge.bliscdn.com/Visionbeats/index.m3u8
@@ -5336,6 +5315,9 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/pl
 #EXTINF:-1 group-title="Dünya Kanalları / Müzik" tvg-id="YRFMusic.in@Nepal" tvg-logo="https://i.imgur.com/mxx05Z9.png" tvg-name="YRF Music Nepal",YRF Music Nepal
 #EXTGRP:Dünya Kanalları / Müzik
 https://vidaa.kableone.com/hls/live/2111218/YrfMusic/1.m3u8
+#EXTINF:-1 group-title="Dünya Kanalları / Müzik" tvg-id="ZBMusic.in@HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/zbmusic.png" tvg-name="ZB Music (720p)",ZB Music (720p)
+#EXTGRP:Dünya Kanalları / Müzik
+https://server.zillarbarta.com/zbmusic/index.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Müzik" tvg-id="ZICOTV.rs@SD" tvg-logo="https://i.imgur.com/8wbTnNW.png" tvg-name="ZICO TV (720p)",ZICO TV (720p)
 #EXTGRP:Dünya Kanalları / Müzik
 https://gjirafa-video-live.gjirafa.net/gjvideo-live/j3a-n14-2pf-g3s/index.m3u8
@@ -5387,9 +5369,6 @@ https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Spor" tvg-id="AlkassEight.qa@SD" tvg-logo="https://i.imgur.com/ADQkn9l.png" tvg-name="Alkass Eight (1080p)",Alkass Eight (1080p)
 #EXTGRP:Dünya Kanalları / Spor
 http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_8/index.m3u8
-#EXTINF:-1 group-title="Dünya Kanalları / Spor" tvg-id="AlkassFive.qa@SD" tvg-logo="https://i.imgur.com/6RGNGsM.png" tvg-name="Alkass Five (1080p)",Alkass Five (1080p)
-#EXTGRP:Dünya Kanalları / Spor
-http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_5/index.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Spor" tvg-id="AlkassFour.qa@SD" tvg-logo="https://i.imgur.com/iDL65Wu.png" tvg-name="Alkass Four (1080p)",Alkass Four (1080p)
 #EXTGRP:Dünya Kanalları / Spor
 http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8
@@ -6188,6 +6167,12 @@ http://88.212.7.14/live/sport2_cz_avc_25p/playlist.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Spor" tvg-id="Sportitalia.it@SD" tvg-logo="https://i.imgur.com/0CJGGgd.png" tvg-name="Sportitalia (1080p)",Sportitalia (1080p)
 #EXTGRP:Dünya Kanalları / Spor
 https://distribution.sportitalialive.it/sportitalia/sihd_abr2/playlist.m3u8
+#EXTINF:-1 group-title="Dünya Kanalları / Spor" tvg-id="SportitaliaSolocalcio.it@SD" tvg-logo="https://i.imgur.com/hu56Ya5.png" tvg-name="Sportitalia Solocalcio (1080p)",Sportitalia Solocalcio (1080p)
+#EXTGRP:Dünya Kanalları / Spor
+https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8
+#EXTINF:-1 group-title="Dünya Kanalları / Spor" tvg-id="Sportivnyy.ru@SD" tvg-logo="https://i.imgur.com/ujS6mMo.png" tvg-name="Sportivnyy (1080p)",Sportivnyy (1080p)
+#EXTGRP:Dünya Kanalları / Spor
+https://live-3.otcnet.ru/sportivny/index.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Spor" tvg-id="SportsFirstTV.us@SD" tvg-logo="https://i.imgur.com/Vxnwrjm.png" tvg-name="Sports First TV (1080p)",Sports First TV (1080p)
 #EXTGRP:Dünya Kanalları / Spor
 https://do5w74cshknmq.cloudfront.net/scheduler/scheduleMaster/442.m3u8
@@ -6341,9 +6326,6 @@ https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Spor" tvg-id="VTVPlus.uy@SD" tvg-logo="https://i.imgur.com/nlHDv90.png" tvg-name="VTV Plus (1080p)",VTV Plus (1080p)
 #EXTGRP:Dünya Kanalları / Spor
 http://186.33.57.100:8000/play/a1st/index.m3u8
-#EXTINF:-1 group-title="Dünya Kanalları / Spor" tvg-id="VTV6.vn@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4e/VTV6_new_logo_2026.webp" tvg-name="VTV6 (720p)",VTV6 (720p)
-#EXTGRP:Dünya Kanalları / Spor
-https://dethich.pw/vtv6/index.m3u8
 #EXTINF:-1 group-title="Dünya Kanalları / Spor" tvg-id="WSport.za@SD" tvg-logo="https://i.imgur.com/K4GDwMp.png" tvg-name="W-Sport",W-Sport
 #EXTGRP:Dünya Kanalları / Spor
 http://88.212.7.14/live/wsport_atk/index.m3u8
