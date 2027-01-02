@@ -1,32 +1,32 @@
 # Güncel Kanal Durumu
 
 Güncelleme tarihi: **2 Ocak 2027**
-Son kontrol: **02.01.2027 09:07 (Türkiye saati)**
+Son kontrol: **02.01.2027 16:40 (Türkiye saati)**
 
-Doğrulanan benzersiz kanal: **2194**
+Doğrulanan benzersiz kanal: **2188**
 Favori Listem girdisi: **9**
-Playlist toplam girdisi: **2203**
-Çalışmayan veya bulunamayan kayıt: **847**
-Filtrelenen premium/şüpheli kayıt: **84**
-Benzersiz yayın adresi: **2194**
+Playlist toplam girdisi: **2197**
+Çalışmayan veya bulunamayan kayıt: **863**
+Filtrelenen premium/şüpheli kayıt: **89**
+Benzersiz yayın adresi: **2188**
 
 ## Kategoriler
 
 | Kategori | Kanal |
 |---|---:|
 | Dini | 5 |
-| Dünya Kanalları / Belgesel | 105 |
-| Dünya Kanalları / Ekonomi | 53 |
+| Dünya Kanalları / Belgesel | 99 |
+| Dünya Kanalları / Ekonomi | 52 |
 | Dünya Kanalları / Eğitim | 12 |
-| Dünya Kanalları / Eğlence | 20 |
+| Dünya Kanalları / Eğlence | 22 |
 | Dünya Kanalları / Film | 4 |
-| Dünya Kanalları / Genel | 22 |
-| Dünya Kanalları / Haber | 750 |
+| Dünya Kanalları / Genel | 23 |
+| Dünya Kanalları / Haber | 752 |
 | Dünya Kanalları / Kültür | 21 |
-| Dünya Kanalları / Müzik | 536 |
-| Dünya Kanalları / Spor | 294 |
+| Dünya Kanalları / Müzik | 538 |
+| Dünya Kanalları / Spor | 279 |
 | Dünya Kanalları / Yaşam | 1 |
-| Dünya Kanalları / Çocuk | 221 |
+| Dünya Kanalları / Çocuk | 229 |
 | Ekonomi | 2 |
 | Eğitim | 2 |
 | Eğlence | 8 |
@@ -36,7 +36,7 @@ Benzersiz yayın adresi: **2194**
 | Müzik | 14 |
 | Spor | 5 |
 | Yaşam | 3 |
-| Çocuk | 5 |
+| Çocuk | 6 |
 
 Bu dosya GitHub Actions tarafından otomatik güncellenir.
 
@@ -97,6 +97,7 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - Minika Cocuk (720p)
 - Minika Go (720p)
 - Spacetoon Turkey (720p) [Not 24/7]
+- TRT Cocuk (1440p)
 - TRT Diyanet Cocuk (720p)
 
 ### Spor
@@ -169,6 +170,7 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - Altas TV (720p)
 - Anadolu Net TV (1080p)
 - Aras TV (576p) [Not 24/7]
+- ATV (Turkiye) (1080p)
 - ATV Alanya (1080p)
 - Benguturk TV (720p) [Not 24/7]
 - Beyaz TV (1080p)
@@ -228,7 +230,6 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - Ton TV (720p) [Not 24/7]
 - Trabzon Buyuksehir Belediyesi TV
 - TRT 1 (1440p)
-- TRT 2 (1440p) [Geo-blocked]
 - TRT Avaz (720p)
 - TRT Kurdi (720p)
 - TRT Turk (720p)
@@ -256,7 +257,6 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - Animal Planet (India) HD (1080p)
 - Animal Planet (United Kingdom) (720p)
 - Animal Planet (United States) (720p)
-- Archivos Forenses
 - Asharq Discovery (1080p)
 - Asharq Documentary (1080p)
 - Atlas (480p)
@@ -270,28 +270,22 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - CNA Originals (1080p)
 - Court TV (1080p)
 - Crime 360 (1080p)
-- Crimen & Historia (720p)
 - CT2
 - Curiosity NOW EN (1080p)
 - Danger TV (1080p)
 - Dateline 24/7 (1080p)
 - Deadly Women (1080p)
-- Detetives Medicos
 - DocuBay TV (1080p)
 - DocuBox
 - DocuBox Russia
 - Documentary+ (1080p)
 - Dokusat (1080p)
-- Dossiers FBI
 - Dvojka
 - Ecovision (720p)
 - Epic Crimes (1080p)
-- FBI Files
-- Forensic Files
 - Get.factual (720p)
 - H2
 - Histoire TV (720p)
-- Historia Y Vida (720p)
 - History (Bulgaria)
 - History (Czech Republic)
 - History (Hungary)
@@ -340,6 +334,7 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - RL PRO TV (480p)
 - RT Documentary (1080p) [Geo-blocked]
 - RT Documentary Russian (1080p)
+- Safari TV (576p)
 - Sky Nature (1080p)
 - Smotrim 100% Fakty (1080p)
 - Spektrum (Czech Republic)
@@ -399,7 +394,6 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - Le Nouveau Manager TV
 - NDTV Profit (1080p)
 - Negocios TV (1080p)
-- Pro Business (720p)
 - QBC (1080p)
 - RBK-TV (1080p)
 - Schwab Network (1080p)
@@ -440,11 +434,13 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - ITV Deportes (720p)
 - LibelulaChile TV (720p)
 - Mas Network Television (720p)
+- ON Sports+ (720p)
 - PSN (288p)
 - Red+ (1080p)
 - Right Now TV (720p)
 - Smash Radio TT (720p)
 - TV Zoom (720p)
+- Unique TV (576p)
 - Vergina TV (1080p)
 - ZikaTV (720p)
 
@@ -461,6 +457,7 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - Arirang TV Korea (1080p)
 - Arirang TV UN (1080p)
 - Canal 33 Tijuana (720p)
+- CEACOM TV (1080p) [Not 24/7]
 - Dong Nai TV 1 (720p)
 - FomixTV (1080p)
 - NERY TV (360p)
@@ -621,6 +618,7 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - Berita RTM (1080p)
 - BFM TV (1080p)
 - BFM2 (1080p)
+- Bharat AtoZ (720p)
 - Bharat Express (1080p)
 - Bharat24 (1080p)
 - BHI Channel (720p)
@@ -667,7 +665,6 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - CGTN French (1080p)
 - CGTN Russian (1080p)
 - CGTN Spanish (1080p)
-- Changsha News Channel
 - Channel 24 (Ukraine) (1080p)
 - Channel 5 (Ukraine) (1080p)
 - Channel 9 (Israel) (1080p)
@@ -703,7 +700,6 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - Conecta2TV (720p) [Not 24/7]
 - Contivision (720p)
 - Corfu Channel (720p)
-- Crimea 24 (576p)
 - CT24 (1080p)
 - CTVN AKD Plus (1080p)
 - Current Time TV (1080p)
@@ -784,6 +780,7 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - Global India (720p)
 - Global Punjab (1080p)
 - Globe TV (720p)
+- GloboNews (1080p)
 - Good News Today (1080p)
 - Govorit Moskva (720p)
 - GS TV (576p)
@@ -807,6 +804,7 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - Hir TV
 - HLN (1080p)
 - HMTV (India) (720p)
+- Hornbill TV (576p)
 - Hum News (720p)
 - I News (1080p)
 - i24NEWS Arabic (1080p)
@@ -888,6 +886,7 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - M1 HD
 - M95 Television Marbella (1080p) [Not 24/7]
 - Ma'an TV (720p)
+- Madhimugam TV (576p)
 - Mahaa News (1080p)
 - Mahua Khabar (1080p)
 - Makan 33 (1080p)
@@ -1028,7 +1027,6 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - Payvand TV (United States) (720p)
 - PBO (Peru) (1080p)
 - Perviy Informationniy HD (1080p)
-- Pervyy Respublikanskiy (576p)
 - Plena TV (720p)
 - Polimer News (576p)
 - Power TV (India) (576p)
@@ -1061,6 +1059,7 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - Raatdin Bangla (720p)
 - Radio Ancon (720p)
 - Radio Isla TV (1080p)
+- Radio Uno Tacna (720p)
 - Rai News 24 HD (1080p)
 - Raj News Kannada (576p)
 - Raj News Malayalam (576p)
@@ -1103,6 +1102,7 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - Sakshi TV (1080p)
 - Salaam TV (720p)
 - Salem News Channel (1080p)
+- Samachar Plus 24x7 (576p)
 - Sandesh News (1080p)
 - Sanjha TV (1080p)
 - SBT News (720p)
@@ -1117,9 +1117,8 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - Sky News Arabia Vertical (1080p)
 - Sky News Arabia Vertical SD (1280p) [Not 24/7]
 - Sterk TV (1080p)
-- STV Haryana News (576p)
 - Suara Surabaya Visual Radio (720p)
-- Suceso TV (720p) [Not 24/7]
+- Such TV (1080p)
 - Sudarshan News (1080p)
 - Suno News HD (720p)
 - Super Express TV (1080p)
@@ -1317,7 +1316,6 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - BTA TV (720p)
 - Buenisima Radio TV
 - Busuioc TV (1080p)
-- Cadena Elite Granada (720p) [Not 24/7]
 - California Music Channel (1080p)
 - CCTV-11 (720p)
 - CCTV-15 (720p)
@@ -1451,7 +1449,6 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - LIVExLIVE (1080p)
 - Lobo TV (720p)
 - Look Thoong TV (720p) [Not 24/7]
-- Los Angeles TV Radio
 - M+ (1080p)
 - M-1 (480p)
 - m2o TV (1080p)
@@ -1463,7 +1460,6 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - Maimon TV Canal 3 (720p) [Not 24/7]
 - Majid Al Mohandis (1080p)
 - Makao TV (1080i)
-- Marosvasarhelyi Radio Romania (576p)
 - Mas FM (720p)
 - Mas23 TV
 - MasMusica FM (720p)
@@ -1480,6 +1476,7 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - Messatida TV (720p)
 - Metaleitor TV
 - Metropoli Medios TV (720p)
+- Metropolitana del Cuzco (768p)
 - mfm (1080p)
 - Mh 1 Music (720p)
 - Mi Musica Popular (1080p)
@@ -1494,7 +1491,13 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - Mooz Ro!
 - Mosaique FM (1080p)
 - Movie Music by Stingray (1080p)
+- MTV Biggest Pop (1080p)
+- MTV Biggest Pop BR (1080p)
+- MTV Biggest Pop CA (1080p)
+- MTV Biggest Pop LatAm (1080p)
 - MTV Classic (480p)
+- MTV Classic BR (720p)
+- MTV Classic CA (720p)
 - MTV Live (1080p)
 - MTV Live HD (720p)
 - Music Box Classic
@@ -1565,6 +1568,7 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - PTC Music (720p)
 - Public Music (576p)
 - Punjabi Hits (1080p)
+- Punjabi Music HD (720p)
 - Qello Concerts by Stingray (1080p)
 - Qmusic (720p)
 - Qwest TV (1080p)
@@ -1603,7 +1607,6 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - Radio Punto Rojo 89.7 FM Guayaquil (1080p)
 - Radio Realpolitik (720p)
 - Radio Romania 3Net (480p)
-- Radio Romania Antena Satelor (720p) [Not 24/7]
 - Radio Rumba TV (720p)
 - Radio San Cristobal 88.7 FM
 - Radio SWH TV (1080p)
@@ -1643,7 +1646,6 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - RTL Gold (Luxembourg) (1080p)
 - RTV Vida (1080p)
 - RU.TV (1080p)
-- Rumba TV (1080p)
 - RumbaMix TV (720p)
 - Sabor TV (720p)
 - Salsa Gorda Television (1080p)
@@ -1736,7 +1738,6 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - Totalmusic 80s (720p)
 - Trace Brazuca HD (1080p)
 - Trace Urban (1080p)
-- Traditional TV (1080p)
 - Tropi Q 99.7 FM (1080p)
 - Tropical Moon Urban TV [Not 24/7]
 - Tropicalia 93.9 FM
@@ -1814,6 +1815,7 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - Al Iraqia Sport (720p)
 - American Ninja Warrior (1080p)
 - AntenaPlay Events (576p) [Not 24/7]
+- AntenaSport
 - Arena4
 - Arryadia (720p)
 - AS3 Sport TV (1080p)
@@ -1849,15 +1851,12 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - DAZN Heldinnen x Pluto TV
 - DD Sports (1080p)
 - DD Sports HD (1080p)
-- Diema Sport (1080p)
 - DraftKings Network (1080p)
 - DSports Uruguay Premium (1080p)
 - EDGEsport
 - El Canal del Futbol (576p)
 - El-Heddaf TV (1080p)
 - Equidia (1080p)
-- ESPN (1080p)
-- ESPN 2 (1080p)
 - ESPN 2 HD (720p)
 - ESPN 2 Latin America Colombia (1080p)
 - ESPN 3 Latin America (1080p)
@@ -1890,7 +1889,6 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - Eurovision Sport (1080p)
 - F1 Channel (1080p) [Geo-blocked]
 - Fast&FunBox
-- FCK Lovinderne
 - FIFA+ (1080p)
 - FIFA+ French (720p)
 - FIFA+ German (720p)
@@ -1912,7 +1910,6 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - FOX Central Nicaragua (1080p)
 - FOX Central Pamana (1080p)
 - Fox Sports 1 (720p)
-- Fox Sports 2 (1080p)
 - Fox Sports HD
 - FTF Sports (720p)
 - FTV (Bolivia) (720p)
@@ -1966,11 +1963,11 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - NBA AntenaPlay (576p)
 - NBA TV (720p)
 - NBC Sports NOW (1080p)
-- NFL Network (1080p)
 - NHL AntenaPlay (576p) [Not 24/7]
 - NHL Network (1080p)
 - NHRA TV (1080p)
 - Oman Sports TV (1080p) [Not 24/7]
+- ON Sports HD (720p)
 - One 2 (1080p)
 - ORF Sport+
 - Ovacion TV (720p) [Not 24/7]
@@ -2010,14 +2007,6 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - Setanta Sports 3 (1080p)
 - Setanta Sports+ Georgia (1080p)
 - Sky Racing 1 (720p)
-- Sky Sports Cricket
-- Sky Sports F1
-- Sky Sports Football
-- Sky Sports Golf
-- Sky Sports News
-- Sky Sports NFL
-- Sky Sports Racing
-- Sky Sports+
 - Slopes TV (720p)
 - SOS Kanal Plus (1080p)
 - Spiler 1
@@ -2032,6 +2021,8 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - Sport1 (Germany) (540p)
 - Sport2
 - Sport2 HD
+- Sportitalia (1080p)
+- Sportivnyy (1080p)
 - Sports First TV (1080p)
 - Sports Television (1080p) [Not 24/7]
 - Sqala TV (720p)
@@ -2053,10 +2044,6 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - The Cowboy Channel Canada (1080p)
 - Tigo Sports (Bolivia) (1080p)
 - Tigo Sports (Honduras) (1080p)
-- TNT Sports 1
-- TNT Sports 2
-- TNT Sports 3
-- TNT Sports 4
 - TNT Sports Premium ArgentinaHD (1080p)
 - TNT Sports Premium HD (1080p)
 - TR Sport (480p)
@@ -2066,7 +2053,6 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - TUDN (United States) (1080p) [Geo-blocked]
 - Turf Movil (720p)
 - Turkmenistan Sport (406p) [Not 24/7]
-- TV 2 Sport
 - TVMsport+ (720p) [Geo-blocked]
 - TVP Sport (720p)
 - TVS Bowling Network (720p)
@@ -2114,9 +2100,10 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - Atfal & Mawaheb TV (1080p)
 - Baby Shark TV (1080p)
 - Baby Time (576p)
-- BabyFirst (720p)
+- BabyFirst (1080p)
 - BabyFirst Spanish (1080p)
 - Balapan HD (1080p)
+- Balapan International (1080p)
 - Balastan
 - BeJoy.kids (1080p)
 - Biznet Kids (1080p)
@@ -2124,7 +2111,7 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - Boom (576p)
 - Boomerang (France) HD (720p)
 - Boomerang (United Kingdom) (1080p)
-- Boomerang (United States) (720p)
+- Boomerang (United States) (1080p)
 - Botflix Kids (1080p)
 - Brat TV (1080p)
 - Bravo! Kids TV
@@ -2155,6 +2142,7 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - Cartoonito Latin America Brazil (720p)
 - Cartoonito Latin America Mexico (720p)
 - CBBC HD [Not 24/7]
+- CBeebies Asia Vietnam (720p)
 - CCTV-14 HD (1080p)
 - Chikitoonz (1080p)
 - Chinola TV (1080p) [Not 24/7]
@@ -2173,13 +2161,14 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - Disney Channel (Czech Republic)
 - Disney Channel (Hungary)
 - Disney Channel (Poland) HD (1080p)
-- Disney Channel (United States) (720p)
+- Disney Channel (United States) (1080p)
 - Disney Channel Latin America (1080p)
 - Disney Channel Latin America Center (1080p)
 - Disney Channel Latin America Mexico (720p)
 - Disney Channel Latin America North (576p)
+- Disney International HD (1080p)
 - Disney XD (Poland) (576p)
-- Disney XD (United States) (720p)
+- Disney XD (United States) (1080p)
 - Duck TV
 - ducktv HD
 - ducktv PLUS
@@ -2195,15 +2184,16 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - Gulli (1080p)
 - HappyKids (1080p)
 - Hasbro Legends (1080p) [Geo-blocked]
-- IRIB Omid (1080p)
+- Hey Arnold!
 - Iunior TV (1080p)
-- JimJam
-- JimJam Czechia
+- JimJam (Hungary)
+- JimJam (Hungary) Czechia
 - JimJam Europe (720p) [Geo-blocked]
 - JimJam MEA
 - Junior (720p)
 - Kartoon Channel! (1080p)
 - Kidoodle.TV (1080p)
+- Kids TV
 - KidsFlix (1080p) [Not 24/7]
 - KiKA (1080p) [Not 24/7]
 - KiKA HD
@@ -2211,6 +2201,8 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - Koogi TV (1080p)
 - Kuriakos Kids (1080p)
 - Lego Channel (1080p)
+- LEGO Kids TV
+- Little Stars Universe
 - Logi
 - LooLoo Kids TV
 - M-Net Kids (720p)
@@ -2234,9 +2226,14 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - Nick Jr. (Hungary)
 - Nick Jr. (Italy) (720p)
 - Nick Jr. (Romania) (576i)
-- Nick Jr. (United States) (720p)
+- Nick Jr. (United States) (1080p)
 - Nick Jr. Arabia (1080p)
+- Nick Jr. Club (Germany) (720p)
+- Nick Jr. Club (United States) BR (720p)
+- Nick Jr. Club (United States) LatAm (720p)
 - Nick Jr. Latin America (1080p)
+- Nick Jr. Pluto TV (720p)
+- Nick Jr. Pluto TV CA
 - Nick/Comedy Central +1
 - Nickelodeon (Brazil) (480p)
 - Nickelodeon (Bulgaria)
@@ -2246,7 +2243,7 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - Nickelodeon (Hungary)
 - Nickelodeon (Romania) (576i)
 - Nickelodeon (United Kingdom) (1080p)
-- Nickelodeon (United States) (1080p) [Not 24/7]
+- Nickelodeon (United States) (1080p)
 - Nickelodeon Arabia (1080i)
 - Nickelodeon Junior (720p)
 - Nickelodeon Latin America (1080p)
@@ -2271,8 +2268,6 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - PLUSPLUS
 - pocket.watch (1080p)
 - Polsat JimJam (576p)
-- Pooya TV (1080p)
-- Pooya TV Plus (576p)
 - Rai Yoyo (720p)
 - Reino Infantil (1080p)
 - RiC (1080p)
@@ -2314,7 +2309,6 @@ Aşağıdaki liste son doğrulamada çalışan kanalları kategori bazında gös
 - TVS Pinball Network (480p)
 - Upin & Ipin Channel (360p)
 - Watch it KID! (720p)
-- Xtrema Cartoons
 - Yalduti
 - Yalduti Songs
 - Yoyo

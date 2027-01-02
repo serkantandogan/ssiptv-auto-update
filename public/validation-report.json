@@ -401,6 +401,14 @@
   },
   {
     "source": "IPTV-org public documentary channels worldwide",
+    "channel": "BBC Earth Romania HD (1080i)",
+    "category": "Dünya Kanalları / Belgesel",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444174",
+    "ok": false,
+    "status": "excluded by keyword filter"
+  },
+  {
+    "source": "IPTV-org public documentary channels worldwide",
     "channel": "BBC Earth Turkiye",
     "category": "Dünya Kanalları / Belgesel",
     "url": "https://one.st23.lol/hls/bbc/index.m3u8",
@@ -476,6 +484,14 @@
     "channel": "National Geographic (Romania) (576i)",
     "category": "Dünya Kanalları / Belgesel",
     "url": "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8",
+    "ok": false,
+    "status": "excluded by keyword filter"
+  },
+  {
+    "source": "IPTV-org public documentary channels worldwide",
+    "channel": "National Geographic (Romania) HD (1080i)",
+    "category": "Dünya Kanalları / Belgesel",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444159",
     "ok": false,
     "status": "excluded by keyword filter"
   },
@@ -617,6 +633,14 @@
   },
   {
     "source": "IPTV-org public documentary channels worldwide",
+    "channel": "Viasat Explore (Romania) HD (1080i)",
+    "category": "Dünya Kanalları / Belgesel",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444166",
+    "ok": false,
+    "status": "excluded by keyword filter"
+  },
+  {
+    "source": "IPTV-org public documentary channels worldwide",
     "channel": "Viasat History (Bulgaria) (1080p)",
     "category": "Dünya Kanalları / Belgesel",
     "url": "https://shift03.isp.bg/ViasatHistory_HD/index.m3u8",
@@ -641,6 +665,14 @@
   },
   {
     "source": "IPTV-org public documentary channels worldwide",
+    "channel": "Viasat History (Romania) HD (1080i)",
+    "category": "Dünya Kanalları / Belgesel",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444164",
+    "ok": false,
+    "status": "excluded by keyword filter"
+  },
+  {
+    "source": "IPTV-org public documentary channels worldwide",
     "channel": "Viasat Nature (Bulgaria) (1080p)",
     "category": "Dünya Kanalları / Belgesel",
     "url": "https://shift03.isp.bg/ViasatNature_HD/index.m3u8",
@@ -660,6 +692,14 @@
     "channel": "Viasat Nature (Romania) (576i)",
     "category": "Dünya Kanalları / Belgesel",
     "url": "https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vnature/usergenrnd2g9eqk.m3u8",
+    "ok": false,
+    "status": "excluded by keyword filter"
+  },
+  {
+    "source": "IPTV-org public documentary channels worldwide",
+    "channel": "Viasat Nature (Romania) HD (1080i)",
+    "category": "Dünya Kanalları / Belgesel",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444165",
     "ok": false,
     "status": "excluded by keyword filter"
   },
@@ -820,8 +860,8 @@
     "channel": "ATV (Turkiye) (1080p)",
     "category": "Genel",
     "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8",
-    "ok": false,
-    "status": "GET ReadTimeout"
+    "ok": true,
+    "status": "HEAD 200"
   },
   {
     "source": "IPTV-org Turkey public channels",
@@ -1820,8 +1860,8 @@
     "channel": "TRT 2 (1440p) [Geo-blocked]",
     "category": "Genel",
     "url": "https://tv-trt2.medya.trt.com.tr/master.m3u8",
-    "ok": true,
-    "status": "HEAD 200"
+    "ok": false,
+    "status": "GET 403"
   },
   {
     "source": "IPTV-org Turkey public channels",
@@ -1844,8 +1884,8 @@
     "channel": "TRT Cocuk (1440p)",
     "category": "Çocuk",
     "url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8",
-    "ok": false,
-    "status": "GET 403"
+    "ok": true,
+    "status": "HEAD 200"
   },
   {
     "source": "IPTV-org Turkey public channels",
@@ -2213,7 +2253,7 @@
     "category": "Dünya Kanalları / Haber",
     "url": "http://92news.vdn.dstreamone.net/92newshd/92hd/playlist.m3u8",
     "ok": true,
-    "status": "HEAD 200"
+    "status": "GET 200"
   },
   {
     "source": "IPTV-org public news channels worldwide",
@@ -2829,7 +2869,7 @@
     "category": "Dünya Kanalları / Haber",
     "url": "https://live2.cdnbridge.tv/AlmasirahMubasher/Mubasher_All/playlist.m3u8",
     "ok": true,
-    "status": "GET 200"
+    "status": "HEAD 200"
   },
   {
     "source": "IPTV-org public news channels worldwide",
@@ -3165,7 +3205,7 @@
     "category": "Dünya Kanalları / Ekonomi",
     "url": "https://live-news.asharq.com/asharq.m3u8",
     "ok": true,
-    "status": "HEAD 200"
+    "status": "GET 200"
   },
   {
     "source": "IPTV-org public news channels worldwide",
@@ -3556,8 +3596,8 @@
     "channel": "Bharat AtoZ (720p)",
     "category": "Dünya Kanalları / Haber",
     "url": "https://live.ekamraott.com/4tv/bharata2z/index.m3u8",
-    "ok": false,
-    "status": "GET 404"
+    "ok": true,
+    "status": "HEAD 200"
   },
   {
     "source": "IPTV-org public news channels worldwide",
@@ -3629,7 +3669,7 @@
     "category": "Dünya Kanalları / Haber",
     "url": "https://flv.intechmedia.net/live/ch112.m3u8",
     "ok": false,
-    "status": "GET SSLError"
+    "status": "GET 404"
   },
   {
     "source": "IPTV-org public news channels worldwide",
@@ -4020,8 +4060,8 @@
     "channel": "CEACOM TV (1080p) [Not 24/7]",
     "category": "Dünya Kanalları / Genel",
     "url": "https://eu1.servers10.com:8081/ceacom/index.m3u8",
-    "ok": false,
-    "status": "GET 404"
+    "ok": true,
+    "status": "HEAD 200"
   },
   {
     "source": "IPTV-org public news channels worldwide",
@@ -4068,8 +4108,8 @@
     "channel": "Changsha News Channel",
     "category": "Dünya Kanalları / Haber",
     "url": "https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8?auth_key=1827562249-0-0-3d20ddee1ec840d7460ac6e3a9cb32e2&extra_key=fOKBT4wd6Ly9yyWc2DnUZK9Ki3jOG8lMk2JyW3IB3Vw2Qz0n2GmuEDSAwOXwT1MQep7g8bjXc48HDDQRGQYbrCBTwhc3JvN3RvVVvNll6R0V0XR8XapWcdErfz_T8Oen711krdRrOjqh-TsA5tzmoGXmgSo1mGkqM6UUtZsAilo",
-    "ok": true,
-    "status": "HEAD 200"
+    "ok": false,
+    "status": "GET 403"
   },
   {
     "source": "IPTV-org public news channels worldwide",
@@ -4484,8 +4524,8 @@
     "channel": "Crimea 24 (576p)",
     "category": "Dünya Kanalları / Haber",
     "url": "https://streaming.televizor-24-tochka.ru/live/28.m3u8",
-    "ok": true,
-    "status": "HEAD 200"
+    "ok": false,
+    "status": "GET ConnectTimeout"
   },
   {
     "source": "IPTV-org public news channels worldwide",
@@ -4630,6 +4670,14 @@
     "url": "https://edge-ar.rcs-rds.ro/digi24ar/index.m3u8",
     "ok": true,
     "status": "HEAD 200"
+  },
+  {
+    "source": "IPTV-org public news channels worldwide",
+    "channel": "Digi 24 HD (1080i)",
+    "category": "Dünya Kanalları / Haber",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444046",
+    "ok": false,
+    "status": "GET ReadTimeout"
   },
   {
     "source": "IPTV-org public news channels worldwide",
@@ -5380,8 +5428,8 @@
     "channel": "GloboNews (1080p)",
     "category": "Dünya Kanalları / Haber",
     "url": "http://79.127.238.228:14093",
-    "ok": false,
-    "status": "GET ConnectionError"
+    "ok": true,
+    "status": "HEAD 200"
   },
   {
     "source": "IPTV-org public news channels worldwide",
@@ -5620,8 +5668,8 @@
     "channel": "Hornbill TV (576p)",
     "category": "Dünya Kanalları / Haber",
     "url": "https://fta.ektv.in/live/710/master.m3u8",
-    "ok": false,
-    "status": "GET 404"
+    "ok": true,
+    "status": "HEAD 200"
   },
   {
     "source": "IPTV-org public news channels worldwide",
@@ -5749,7 +5797,7 @@
     "category": "Dünya Kanalları / Haber",
     "url": "https://lecteur.iconetv.bj/hls/live/streamafrika.m3u8",
     "ok": false,
-    "status": "GET ConnectTimeout"
+    "status": "GET ConnectionError"
   },
   {
     "source": "IPTV-org public news channels worldwide",
@@ -6540,8 +6588,8 @@
     "channel": "Madhimugam TV (576p)",
     "category": "Dünya Kanalları / Haber",
     "url": "https://fta.ektv.in/live/711/master.m3u8",
-    "ok": false,
-    "status": "GET 404"
+    "ok": true,
+    "status": "HEAD 200"
   },
   {
     "source": "IPTV-org public news channels worldwide",
@@ -7141,7 +7189,7 @@
     "category": "Dünya Kanalları / Haber",
     "url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_WC_A1/index_new.m3u8",
     "ok": false,
-    "status": "GET 408"
+    "status": "GET ReadTimeout"
   },
   {
     "source": "IPTV-org public news channels worldwide",
@@ -7157,7 +7205,7 @@
     "category": "Dünya Kanalları / Haber",
     "url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_NJ_A1/index_new.m3u8",
     "ok": false,
-    "status": "GET 408"
+    "status": "GET ReadTimeout"
   },
   {
     "source": "IPTV-org public news channels worldwide",
@@ -7165,7 +7213,7 @@
     "category": "Dünya Kanalları / Haber",
     "url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_NYC_A1/index_new.m3u8",
     "ok": false,
-    "status": "GET 408"
+    "status": "GET ReadTimeout"
   },
   {
     "source": "IPTV-org public news channels worldwide",
@@ -7173,7 +7221,7 @@
     "category": "Dünya Kanalları / Haber",
     "url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12XH_A1/index_new.m3u8?omap=https",
     "ok": false,
-    "status": "GET 408"
+    "status": "GET ReadTimeout"
   },
   {
     "source": "IPTV-org public news channels worldwide",
@@ -7181,7 +7229,7 @@
     "category": "Dünya Kanalları / Haber",
     "url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12KH_A1/index_new.m3u8?omap=https",
     "ok": false,
-    "status": "GET 408"
+    "status": "GET ReadTimeout"
   },
   {
     "source": "IPTV-org public news channels worldwide",
@@ -7189,7 +7237,7 @@
     "category": "Dünya Kanalları / Haber",
     "url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12CH_FFLD_MILF_A1/index_new.m3u8?omap=https",
     "ok": false,
-    "status": "GET 408"
+    "status": "GET ReadTimeout"
   },
   {
     "source": "IPTV-org public news channels worldwide",
@@ -7197,7 +7245,7 @@
     "category": "Dünya Kanalları / Haber",
     "url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12HH_A1/index_new.m3u8?omap=https",
     "ok": false,
-    "status": "GET 408"
+    "status": "GET ReadTimeout"
   },
   {
     "source": "IPTV-org public news channels worldwide",
@@ -7213,7 +7261,7 @@
     "category": "Dünya Kanalları / Haber",
     "url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12JH_CENT_A1/index_new.m3u8?omap=https",
     "ok": false,
-    "status": "GET 408"
+    "status": "GET ReadTimeout"
   },
   {
     "source": "IPTV-org public news channels worldwide",
@@ -7229,7 +7277,7 @@
     "category": "Dünya Kanalları / Haber",
     "url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12WH_A1/index_new.m3u8?omap=https",
     "ok": false,
-    "status": "GET 408"
+    "status": "GET ReadTimeout"
   },
   {
     "source": "IPTV-org public news channels worldwide",
@@ -8148,8 +8196,8 @@
     "channel": "Pervyy Respublikanskiy (576p)",
     "category": "Dünya Kanalları / Haber",
     "url": "https://streaming.televizor-24-tochka.ru/live/27.m3u8",
-    "ok": true,
-    "status": "HEAD 200"
+    "ok": false,
+    "status": "GET ConnectTimeout"
   },
   {
     "source": "IPTV-org public news channels worldwide",
@@ -8540,8 +8588,8 @@
     "channel": "Radio Uno Tacna (720p)",
     "category": "Dünya Kanalları / Haber",
     "url": "https://live-evg7.tv360.bitel.com.pe/bitel/radiounotv/playlist.m3u8",
-    "ok": false,
-    "status": "GET 404"
+    "ok": true,
+    "status": "HEAD 200"
   },
   {
     "source": "IPTV-org public news channels worldwide",
@@ -8996,8 +9044,8 @@
     "channel": "Samachar Plus 24x7 (576p)",
     "category": "Dünya Kanalları / Haber",
     "url": "https://fta.ektv.in/live/589/master.m3u8",
-    "ok": false,
-    "status": "GET 404"
+    "ok": true,
+    "status": "HEAD 200"
   },
   {
     "source": "IPTV-org public news channels worldwide",
@@ -9188,8 +9236,8 @@
     "channel": "STV Haryana News (576p)",
     "category": "Dünya Kanalları / Haber",
     "url": "http://103.175.73.12:8080/live/607/607_0.m3u8",
-    "ok": true,
-    "status": "HEAD 200"
+    "ok": false,
+    "status": "GET 404"
   },
   {
     "source": "IPTV-org public news channels worldwide",
@@ -9212,16 +9260,16 @@
     "channel": "Suceso TV (720p) [Not 24/7]",
     "category": "Dünya Kanalları / Haber",
     "url": "https://live.enhdtv.com:8081/8060/index.m3u8",
-    "ok": true,
-    "status": "HEAD 200"
+    "ok": false,
+    "status": "GET 404"
   },
   {
     "source": "IPTV-org public news channels worldwide",
     "channel": "Such TV (1080p)",
     "category": "Dünya Kanalları / Haber",
     "url": "https://video.primexsports.com/suchnews/live/playlist.m3u8",
-    "ok": false,
-    "status": "GET SSLError"
+    "ok": true,
+    "status": "HEAD 200"
   },
   {
     "source": "IPTV-org public news channels worldwide",
@@ -10453,7 +10501,7 @@
     "category": "Dünya Kanalları / Spor",
     "url": "https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8",
     "ok": true,
-    "status": "HEAD 200"
+    "status": "GET 200"
   },
   {
     "source": "IPTV-org public sports channels worldwide",
@@ -10484,8 +10532,8 @@
     "channel": "AntenaSport",
     "category": "Dünya Kanalları / Spor",
     "url": "https://stream1.antenaplay.ro/as/AS.ro/chunklist.m3u8",
-    "ok": false,
-    "status": "GET 404"
+    "ok": true,
+    "status": "HEAD 200"
   },
   {
     "source": "IPTV-org public sports channels worldwide",
@@ -10900,14 +10948,22 @@
     "channel": "Diema Sport (1080p)",
     "category": "Dünya Kanalları / Spor",
     "url": "https://cdn.bulgariatv.workers.dev/diemasport.m3u8",
-    "ok": true,
-    "status": "HEAD 200"
+    "ok": false,
+    "status": "GET 429"
   },
   {
     "source": "IPTV-org public sports channels worldwide",
     "channel": "Digi Sport 1 (576i)",
     "category": "Dünya Kanalları / Spor",
     "url": "https://rundle.tv/proxy5.php?src=https://cdn.akamaisla.shop/duk1/o49t74sjf.asp",
+    "ok": false,
+    "status": "GET ReadTimeout"
+  },
+  {
+    "source": "IPTV-org public sports channels worldwide",
+    "channel": "Digi Sport 1 HD (1080i)",
+    "category": "Dünya Kanalları / Spor",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444075",
     "ok": false,
     "status": "GET ReadTimeout"
   },
@@ -10921,9 +10977,25 @@
   },
   {
     "source": "IPTV-org public sports channels worldwide",
+    "channel": "Digi Sport 2 HD (1080i)",
+    "category": "Dünya Kanalları / Spor",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444080",
+    "ok": false,
+    "status": "GET ReadTimeout"
+  },
+  {
+    "source": "IPTV-org public sports channels worldwide",
     "channel": "Digi Sport 3 (576i)",
     "category": "Dünya Kanalları / Spor",
     "url": "https://rundle.tv/proxy5.php?src=https://cdn.scottystreen.shop/duk3/ufs0c7l08c5leog.asp",
+    "ok": false,
+    "status": "GET ReadTimeout"
+  },
+  {
+    "source": "IPTV-org public sports channels worldwide",
+    "channel": "Digi Sport 3 HD (1080i)",
+    "category": "Dünya Kanalları / Spor",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444082",
     "ok": false,
     "status": "GET ReadTimeout"
   },
@@ -11020,8 +11092,8 @@
     "channel": "ESPN 2 (1080p)",
     "category": "Dünya Kanalları / Spor",
     "url": "http://23.237.104.27:8080/USA_ESPN2/index.m3u8",
-    "ok": true,
-    "status": "HEAD 200"
+    "ok": false,
+    "status": "GET ConnectTimeout"
   },
   {
     "source": "IPTV-org public sports channels worldwide",
@@ -11108,8 +11180,8 @@
     "channel": "ESPN (1080p)",
     "category": "Dünya Kanalları / Spor",
     "url": "http://23.237.104.27:8080/USA_ESPN1/index.m3u8",
-    "ok": true,
-    "status": "HEAD 200"
+    "ok": false,
+    "status": "GET ConnectTimeout"
   },
   {
     "source": "IPTV-org public sports channels worldwide",
@@ -11380,8 +11452,8 @@
     "channel": "FCK Lovinderne",
     "category": "Dünya Kanalları / Spor",
     "url": "https://jmp2.uk/plu-68ac5403de4a734954b5ab75.m3u8",
-    "ok": true,
-    "status": "HEAD 200"
+    "ok": false,
+    "status": "GET 429"
   },
   {
     "source": "IPTV-org public sports channels worldwide",
@@ -11588,8 +11660,8 @@
     "channel": "Fox Sports 2 (1080p)",
     "category": "Dünya Kanalları / Spor",
     "url": "http://23.237.104.27:8080/USA_FS1/index.m3u8",
-    "ok": true,
-    "status": "HEAD 200"
+    "ok": false,
+    "status": "GET ConnectTimeout"
   },
   {
     "source": "IPTV-org public sports channels worldwide",
@@ -12172,8 +12244,8 @@
     "channel": "NFL Network (1080p)",
     "category": "Dünya Kanalları / Spor",
     "url": "http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8",
-    "ok": true,
-    "status": "HEAD 200"
+    "ok": false,
+    "status": "GET ConnectTimeout"
   },
   {
     "source": "IPTV-org public sports channels worldwide",
@@ -12220,16 +12292,16 @@
     "channel": "ON Sports HD (720p)",
     "category": "Dünya Kanalları / Spor",
     "url": "http://antm.dynu.net:14285/rtp/232.84.1.208:9222",
-    "ok": false,
-    "status": "GET 401"
+    "ok": true,
+    "status": "GET 200"
   },
   {
     "source": "IPTV-org public sports channels worldwide",
     "channel": "ON Sports+ (720p)",
     "category": "Dünya Kanalları / Eğlence",
     "url": "http://antm.dynu.net:14285/rtp/232.84.1.220:9294",
-    "ok": false,
-    "status": "GET 401"
+    "ok": true,
+    "status": "GET 200"
   },
   {
     "source": "IPTV-org public sports channels worldwide",
@@ -12534,6 +12606,14 @@
     "url": "http://91.235.165.117:8001/play/a080/index.m3u8",
     "ok": true,
     "status": "HEAD 200"
+  },
+  {
+    "source": "IPTV-org public sports channels worldwide",
+    "channel": "Prima Sport 5 HD (1080i)",
+    "category": "Dünya Kanalları / Spor",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444111",
+    "ok": false,
+    "status": "GET ReadTimeout"
   },
   {
     "source": "IPTV-org public sports channels worldwide",
@@ -12868,64 +12948,72 @@
     "channel": "Sky Sports Cricket",
     "category": "Dünya Kanalları / Spor",
     "url": "http://15.204.22.117/stream/838/index.m3u8",
-    "ok": true,
-    "status": "HEAD 200"
+    "ok": false,
+    "status": "GET 403"
   },
   {
     "source": "IPTV-org public sports channels worldwide",
     "channel": "Sky Sports F1",
     "category": "Dünya Kanalları / Spor",
     "url": "http://15.204.22.117/stream/840/index.m3u8",
-    "ok": true,
-    "status": "HEAD 200"
+    "ok": false,
+    "status": "GET 403"
   },
   {
     "source": "IPTV-org public sports channels worldwide",
     "channel": "Sky Sports Football",
     "category": "Dünya Kanalları / Spor",
     "url": "http://15.204.22.117/stream/837/index.m3u8",
-    "ok": true,
-    "status": "HEAD 200"
+    "ok": false,
+    "status": "GET 403"
   },
   {
     "source": "IPTV-org public sports channels worldwide",
     "channel": "Sky Sports Golf",
     "category": "Dünya Kanalları / Spor",
     "url": "http://15.204.22.117:80/stream/839/index.m3u8",
-    "ok": true,
-    "status": "HEAD 200"
+    "ok": false,
+    "status": "GET 403"
   },
   {
     "source": "IPTV-org public sports channels worldwide",
     "channel": "Sky Sports News",
     "category": "Dünya Kanalları / Spor",
     "url": "http://15.204.22.117/stream/1530/index.m3u8",
-    "ok": true,
-    "status": "HEAD 200"
+    "ok": false,
+    "status": "GET 403"
   },
   {
     "source": "IPTV-org public sports channels worldwide",
     "channel": "Sky Sports NFL",
     "category": "Dünya Kanalları / Spor",
     "url": "http://15.204.22.117/stream/843/index.m3u8",
-    "ok": true,
-    "status": "HEAD 200"
+    "ok": false,
+    "status": "GET 403"
   },
   {
     "source": "IPTV-org public sports channels worldwide",
     "channel": "Sky Sports Racing",
     "category": "Dünya Kanalları / Spor",
     "url": "http://15.204.22.117/stream/845/index.m3u8",
-    "ok": true,
-    "status": "HEAD 200"
+    "ok": false,
+    "status": "GET 403"
+  },
+  {
+    "source": "IPTV-org public sports channels worldwide",
+    "channel": "Sky Sports Tennis",
+    "category": "Dünya Kanalları / Spor",
+    "url": "http://15.204.22.117/stream/841/index.m3u8",
+    "ok": false,
+    "status": "GET 403"
   },
   {
     "source": "IPTV-org public sports channels worldwide",
     "channel": "Sky Sports+",
     "category": "Dünya Kanalları / Spor",
     "url": "http://15.204.22.117/stream/1531/index.m3u8",
-    "ok": true,
-    "status": "HEAD 200"
+    "ok": false,
+    "status": "GET 403"
   },
   {
     "source": "IPTV-org public sports channels worldwide",
@@ -13092,8 +13180,8 @@
     "channel": "Sportitalia (1080p)",
     "category": "Dünya Kanalları / Spor",
     "url": "https://distribution.sportitalialive.it/sportitalia/sihd_abr2/playlist.m3u8",
-    "ok": false,
-    "status": "GET ConnectionError"
+    "ok": true,
+    "status": "HEAD 200"
   },
   {
     "source": "IPTV-org public sports channels worldwide",
@@ -13116,8 +13204,8 @@
     "channel": "Sportivnyy (1080p)",
     "category": "Dünya Kanalları / Spor",
     "url": "https://live-3.otcnet.ru/sportivny/index.m3u8",
-    "ok": false,
-    "status": "GET 503"
+    "ok": true,
+    "status": "HEAD 200"
   },
   {
     "source": "IPTV-org public sports channels worldwide",
@@ -13364,32 +13452,32 @@
     "channel": "TNT Sports 1",
     "category": "Dünya Kanalları / Spor",
     "url": "http://57.128.184.116:80/stream/729/index.m3u8",
-    "ok": true,
-    "status": "HEAD 200"
+    "ok": false,
+    "status": "GET 403"
   },
   {
     "source": "IPTV-org public sports channels worldwide",
     "channel": "TNT Sports 2",
     "category": "Dünya Kanalları / Spor",
     "url": "http://57.128.184.116/stream/730/index.m3u8",
-    "ok": true,
-    "status": "HEAD 200"
+    "ok": false,
+    "status": "GET 403"
   },
   {
     "source": "IPTV-org public sports channels worldwide",
     "channel": "TNT Sports 3",
     "category": "Dünya Kanalları / Spor",
     "url": "http://57.128.184.116/stream/731/index.m3u8",
-    "ok": true,
-    "status": "HEAD 200"
+    "ok": false,
+    "status": "GET 403"
   },
   {
     "source": "IPTV-org public sports channels worldwide",
     "channel": "TNT Sports 4",
     "category": "Dünya Kanalları / Spor",
     "url": "http://57.128.184.116/stream/732/index.m3u8",
-    "ok": true,
-    "status": "HEAD 200"
+    "ok": false,
+    "status": "GET 403"
   },
   {
     "source": "IPTV-org public sports channels worldwide",
@@ -13492,8 +13580,8 @@
     "channel": "TV 2 Sport",
     "category": "Dünya Kanalları / Spor",
     "url": "http://57.128.184.116/stream/2586/index.m3u8",
-    "ok": true,
-    "status": "HEAD 200"
+    "ok": false,
+    "status": "GET 403"
   },
   {
     "source": "IPTV-org public sports channels worldwide",
@@ -13961,9 +14049,9 @@
   },
   {
     "source": "IPTV-org public kids channels worldwide",
-    "channel": "BabyFirst (720p)",
+    "channel": "BabyFirst (1080p)",
     "category": "Dünya Kanalları / Çocuk",
-    "url": "https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8",
+    "url": "https://sxcce.dpdns.org/live/31952.m3u8",
     "ok": true,
     "status": "HEAD 200"
   },
@@ -13988,8 +14076,8 @@
     "channel": "Balapan International (1080p)",
     "category": "Dünya Kanalları / Çocuk",
     "url": "https://live-3.otcnet.ru/Balapan/index.m3u8",
-    "ok": false,
-    "status": "GET 503"
+    "ok": true,
+    "status": "HEAD 200"
   },
   {
     "source": "IPTV-org public kids channels worldwide",
@@ -14105,9 +14193,9 @@
   },
   {
     "source": "IPTV-org public kids channels worldwide",
-    "channel": "Boomerang (United States) (720p)",
+    "channel": "Boomerang (United States) (1080p)",
     "category": "Dünya Kanalları / Çocuk",
-    "url": "http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8",
+    "url": "https://sxcce.dpdns.org/live/31958.m3u8",
     "ok": true,
     "status": "HEAD 200"
   },
@@ -14173,7 +14261,7 @@
     "category": "Dünya Kanalları / Çocuk",
     "url": "https://stream.russian-tv.com/stream?channel=karusel",
     "ok": true,
-    "status": "HEAD 200"
+    "status": "GET 200"
   },
   {
     "source": "IPTV-org public kids channels worldwide",
@@ -14428,8 +14516,8 @@
     "channel": "CBeebies Asia Vietnam (720p)",
     "category": "Dünya Kanalları / Çocuk",
     "url": "http://antm.dynu.net:14285/rtp/232.84.3.200:11122",
-    "ok": false,
-    "status": "GET 401"
+    "ok": true,
+    "status": "GET 200"
   },
   {
     "source": "IPTV-org public kids channels worldwide",
@@ -14665,9 +14753,9 @@
   },
   {
     "source": "IPTV-org public kids channels worldwide",
-    "channel": "Disney Channel (United States) (720p)",
+    "channel": "Disney Channel (United States) (1080p)",
     "category": "Dünya Kanalları / Çocuk",
-    "url": "https://sxcce.dpdns.org/live/31962.m3u8",
+    "url": "https://sxcce.dpdns.org/live/31955.m3u8",
     "ok": true,
     "status": "HEAD 200"
   },
@@ -14716,8 +14804,8 @@
     "channel": "Disney International HD (1080p)",
     "category": "Dünya Kanalları / Çocuk",
     "url": "http://58.147.140.106:8000/play/a0bi/index.m3u8",
-    "ok": false,
-    "status": "GET 404"
+    "ok": true,
+    "status": "HEAD 200"
   },
   {
     "source": "IPTV-org public kids channels worldwide",
@@ -14729,9 +14817,9 @@
   },
   {
     "source": "IPTV-org public kids channels worldwide",
-    "channel": "Disney XD (United States) (720p)",
+    "channel": "Disney XD (United States) (1080p)",
     "category": "Dünya Kanalları / Çocuk",
-    "url": "http://85.237.89.70:9590/uk-s/Disney-XD/index.m3u8",
+    "url": "https://sxcce.dpdns.org/live/31960.m3u8",
     "ok": true,
     "status": "HEAD 200"
   },
@@ -15004,8 +15092,8 @@
     "channel": "Hey Arnold!",
     "category": "Dünya Kanalları / Çocuk",
     "url": "https://jmp2.uk/plu-66c79221b1a34600087e264d.m3u8",
-    "ok": false,
-    "status": "GET 429"
+    "ok": true,
+    "status": "GET 200"
   },
   {
     "source": "IPTV-org public kids channels worldwide",
@@ -15028,8 +15116,8 @@
     "channel": "IRIB Omid (1080p)",
     "category": "Dünya Kanalları / Çocuk",
     "url": "https://ncdn.telewebion.ir/omid/live/playlist.m3u8",
-    "ok": true,
-    "status": "GET 200"
+    "ok": false,
+    "status": "GET ConnectTimeout"
   },
   {
     "source": "IPTV-org public kids channels worldwide",
@@ -15057,7 +15145,7 @@
   },
   {
     "source": "IPTV-org public kids channels worldwide",
-    "channel": "JimJam",
+    "channel": "JimJam (Hungary)",
     "category": "Dünya Kanalları / Çocuk",
     "url": "http://88.212.7.14/live/jim_jam_hun/index.m3u8",
     "ok": true,
@@ -15065,11 +15153,19 @@
   },
   {
     "source": "IPTV-org public kids channels worldwide",
-    "channel": "JimJam Czechia",
+    "channel": "JimJam (Hungary) Czechia",
     "category": "Dünya Kanalları / Çocuk",
     "url": "http://88.212.15.50/live/test_jim_jam/playlist.m3u8",
     "ok": true,
     "status": "HEAD 200"
+  },
+  {
+    "source": "IPTV-org public kids channels worldwide",
+    "channel": "JimJam (Romania) (576i)",
+    "category": "Dünya Kanalları / Çocuk",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444222",
+    "ok": false,
+    "status": "GET ReadTimeout"
   },
   {
     "source": "IPTV-org public kids channels worldwide",
@@ -15124,8 +15220,8 @@
     "channel": "Kids TV",
     "category": "Dünya Kanalları / Çocuk",
     "url": "http://origin5.mediacdn.ru/live/kidstv/index.m3u8",
-    "ok": false,
-    "status": "GET 503"
+    "ok": true,
+    "status": "HEAD 200"
   },
   {
     "source": "IPTV-org public kids channels worldwide",
@@ -15212,16 +15308,16 @@
     "channel": "LEGO Kids TV",
     "category": "Dünya Kanalları / Çocuk",
     "url": "https://jmp2.uk/plu-60fb01a24795a6000762fe83.m3u8",
-    "ok": false,
-    "status": "GET 429"
+    "ok": true,
+    "status": "HEAD 200"
   },
   {
     "source": "IPTV-org public kids channels worldwide",
     "channel": "Little Stars Universe",
     "category": "Dünya Kanalları / Çocuk",
     "url": "https://jmp2.uk/plu-51c75f7bb6f26ba1cd00002f.m3u8",
-    "ok": false,
-    "status": "GET 429"
+    "ok": true,
+    "status": "GET 200"
   },
   {
     "source": "IPTV-org public kids channels worldwide",
@@ -15521,9 +15617,9 @@
   },
   {
     "source": "IPTV-org public kids channels worldwide",
-    "channel": "Nick Jr. (United States) (720p)",
+    "channel": "Nick Jr. (United States) (1080p)",
     "category": "Dünya Kanalları / Çocuk",
-    "url": "http://212.5.144.156:8080/nickjr/index.m3u8",
+    "url": "https://sxcce.dpdns.org/live/31950.m3u8",
     "ok": true,
     "status": "HEAD 200"
   },
@@ -15540,24 +15636,24 @@
     "channel": "Nick Jr. Club (Germany) (720p)",
     "category": "Dünya Kanalları / Çocuk",
     "url": "https://jmp2.uk/plu-67f3eb1c443f0671bc03ece8.m3u8",
-    "ok": false,
-    "status": "GET 429"
+    "ok": true,
+    "status": "HEAD 200"
   },
   {
     "source": "IPTV-org public kids channels worldwide",
     "channel": "Nick Jr. Club (United States) BR (720p)",
     "category": "Dünya Kanalları / Çocuk",
     "url": "https://jmp2.uk/plu-6824ce95f09106f4b18f4114.m3u8",
-    "ok": false,
-    "status": "GET 429"
+    "ok": true,
+    "status": "HEAD 200"
   },
   {
     "source": "IPTV-org public kids channels worldwide",
     "channel": "Nick Jr. Club (United States) LatAm (720p)",
     "category": "Dünya Kanalları / Çocuk",
     "url": "https://jmp2.uk/plu-5ddd7cb2cbb9010009b4fe32.m3u8",
-    "ok": false,
-    "status": "GET 429"
+    "ok": true,
+    "status": "HEAD 200"
   },
   {
     "source": "IPTV-org public kids channels worldwide",
@@ -15572,16 +15668,16 @@
     "channel": "Nick Jr. Pluto TV (720p)",
     "category": "Dünya Kanalları / Çocuk",
     "url": "https://jmp2.uk/plu-5ca6748a37b88b269472dad9.m3u8",
-    "ok": false,
-    "status": "GET 429"
+    "ok": true,
+    "status": "HEAD 200"
   },
   {
     "source": "IPTV-org public kids channels worldwide",
     "channel": "Nick Jr. Pluto TV CA",
     "category": "Dünya Kanalları / Çocuk",
     "url": "https://jmp2.uk/plu-62bdb75c3afd1200079146a6.m3u8",
-    "ok": false,
-    "status": "GET 429"
+    "ok": true,
+    "status": "HEAD 200"
   },
   {
     "source": "IPTV-org public kids channels worldwide",
@@ -15697,9 +15793,9 @@
   },
   {
     "source": "IPTV-org public kids channels worldwide",
-    "channel": "Nickelodeon (United States) (1080p) [Not 24/7]",
+    "channel": "Nickelodeon (United States) (1080p)",
     "category": "Dünya Kanalları / Çocuk",
-    "url": "http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8",
+    "url": "https://sxcce.dpdns.org/live/31954.m3u8",
     "ok": true,
     "status": "HEAD 200"
   },
@@ -16332,16 +16428,16 @@
     "channel": "Pooya TV (1080p)",
     "category": "Dünya Kanalları / Çocuk",
     "url": "https://ncdn.telewebion.ir/pooya/live/playlist.m3u8",
-    "ok": true,
-    "status": "GET 200"
+    "ok": false,
+    "status": "GET ConnectTimeout"
   },
   {
     "source": "IPTV-org public kids channels worldwide",
     "channel": "Pooya TV Plus (576p)",
     "category": "Dünya Kanalları / Çocuk",
     "url": "https://ncdn.telewebion.ir/javaneh/live/playlist.m3u8",
-    "ok": true,
-    "status": "GET 200"
+    "ok": false,
+    "status": "GET ConnectTimeout"
   },
   {
     "source": "IPTV-org public kids channels worldwide",
@@ -16916,8 +17012,8 @@
     "channel": "Unique TV (576p)",
     "category": "Dünya Kanalları / Eğlence",
     "url": "https://fta.ektv.in/live/688/master.m3u8",
-    "ok": false,
-    "status": "GET 404"
+    "ok": true,
+    "status": "HEAD 200"
   },
   {
     "source": "IPTV-org public kids channels worldwide",
@@ -16933,7 +17029,7 @@
     "category": "Dünya Kanalları / Çocuk",
     "url": "https://flv.intechmedia.net/live/ch107.m3u8",
     "ok": false,
-    "status": "GET 404"
+    "status": "GET 502"
   },
   {
     "source": "IPTV-org public kids channels worldwide",
@@ -16956,8 +17052,8 @@
     "channel": "Xtrema Cartoons",
     "category": "Dünya Kanalları / Çocuk",
     "url": "https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8",
-    "ok": true,
-    "status": "GET 200"
+    "ok": false,
+    "status": "GET ReadTimeout"
   },
   {
     "source": "IPTV-org public kids channels worldwide",
@@ -17081,6 +17177,14 @@
   },
   {
     "source": "IPTV-org public documentary channels worldwide",
+    "channel": "Animal Planet Europe Romania (576i)",
+    "category": "Dünya Kanalları / Belgesel",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444152",
+    "ok": false,
+    "status": "GET ReadTimeout"
+  },
+  {
+    "source": "IPTV-org public documentary channels worldwide",
     "channel": "Animal Planet Latin America HD (1080p)",
     "category": "Dünya Kanalları / Belgesel",
     "url": "http://200.50.155.180:8010/play/animal/index.m3u8",
@@ -17092,8 +17196,8 @@
     "channel": "Archivos Forenses",
     "category": "Dünya Kanalları / Belgesel",
     "url": "https://jmp2.uk/plu-5f984f4a09e92d0007d74647.m3u8",
-    "ok": true,
-    "status": "HEAD 200"
+    "ok": false,
+    "status": "GET 429"
   },
   {
     "source": "IPTV-org public documentary channels worldwide",
@@ -17284,8 +17388,8 @@
     "channel": "Crimen & Historia (720p)",
     "category": "Dünya Kanalları / Belgesel",
     "url": "https://jmp2.uk/plu-64ddcbb14c5ed80008fad416.m3u8",
-    "ok": true,
-    "status": "HEAD 200"
+    "ok": false,
+    "status": "GET 429"
   },
   {
     "source": "IPTV-org public documentary channels worldwide",
@@ -17332,8 +17436,8 @@
     "channel": "Detetives Medicos",
     "category": "Dünya Kanalları / Belgesel",
     "url": "https://jmp2.uk/plu-638df93ae2f2a3000737c168.m3u8",
-    "ok": true,
-    "status": "GET 200"
+    "ok": false,
+    "status": "GET 429"
   },
   {
     "source": "IPTV-org public documentary channels worldwide",
@@ -17358,6 +17462,14 @@
     "url": "https://dash3.antik.sk/live/test_docubox_medium_atk/playlist.m3u8",
     "ok": true,
     "status": "HEAD 200"
+  },
+  {
+    "source": "IPTV-org public documentary channels worldwide",
+    "channel": "DocuBox Romania (1080i)",
+    "category": "Dünya Kanalları / Belgesel",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444183",
+    "ok": false,
+    "status": "GET ReadTimeout"
   },
   {
     "source": "IPTV-org public documentary channels worldwide",
@@ -17388,8 +17500,8 @@
     "channel": "Dossiers FBI",
     "category": "Dünya Kanalları / Belgesel",
     "url": "https://jmp2.uk/plu-5f8edad922b10b000753bc37.m3u8",
-    "ok": true,
-    "status": "HEAD 200"
+    "ok": false,
+    "status": "GET 429"
   },
   {
     "source": "IPTV-org public documentary channels worldwide",
@@ -17428,16 +17540,16 @@
     "channel": "FBI Files",
     "category": "Dünya Kanalları / Belgesel",
     "url": "https://jmp2.uk/plu-62bdaa32a1b2fd00076693e8.m3u8",
-    "ok": true,
-    "status": "HEAD 200"
+    "ok": false,
+    "status": "GET 429"
   },
   {
     "source": "IPTV-org public documentary channels worldwide",
     "channel": "Forensic Files",
     "category": "Dünya Kanalları / Belgesel",
     "url": "https://jmp2.uk/plu-62e92392a3e6270007f562e8.m3u8",
-    "ok": true,
-    "status": "HEAD 200"
+    "ok": false,
+    "status": "GET 429"
   },
   {
     "source": "IPTV-org public documentary channels worldwide",
@@ -17476,8 +17588,8 @@
     "channel": "Historia Y Vida (720p)",
     "category": "Dünya Kanalları / Belgesel",
     "url": "https://jmp2.uk/plu-67517f923a61d40008c451f0.m3u8",
-    "ok": true,
-    "status": "HEAD 200"
+    "ok": false,
+    "status": "GET 429"
   },
   {
     "source": "IPTV-org public documentary channels worldwide",
@@ -18348,8 +18460,8 @@
     "channel": "Safari TV (576p)",
     "category": "Dünya Kanalları / Belgesel",
     "url": "https://fta.ektv.in/live/410/master.m3u8",
-    "ok": false,
-    "status": "GET 404"
+    "ok": true,
+    "status": "HEAD 200"
   },
   {
     "source": "IPTV-org public documentary channels worldwide",
@@ -19236,8 +19348,8 @@
     "channel": "Cadena Elite Granada (720p) [Not 24/7]",
     "category": "Dünya Kanalları / Müzik",
     "url": "https://cloudvideo.servers10.com:8081/8004/index.m3u8",
-    "ok": true,
-    "status": "HEAD 200"
+    "ok": false,
+    "status": "GET 404"
   },
   {
     "source": "IPTV-org public music channels worldwide",
@@ -20557,7 +20669,7 @@
     "category": "Dünya Kanalları / Müzik",
     "url": "https://streamyes.alsolnet.com/quebuenaatlanta/live/index.m3u8",
     "ok": false,
-    "status": "GET 403"
+    "status": "GET 404"
   },
   {
     "source": "IPTV-org public music channels worldwide",
@@ -20676,8 +20788,8 @@
     "channel": "Los Angeles TV Radio",
     "category": "Dünya Kanalları / Müzik",
     "url": "https://stmv6.voxtvhd.com.br/losangeles/losangeles/playlist.m3u8",
-    "ok": true,
-    "status": "HEAD 200"
+    "ok": false,
+    "status": "GET ReadTimeout"
   },
   {
     "source": "IPTV-org public music channels worldwide",
@@ -20753,6 +20865,14 @@
   },
   {
     "source": "IPTV-org public music channels worldwide",
+    "channel": "Magic TV (Romania) HD (1080i)",
+    "category": "Dünya Kanalları / Müzik",
+    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444200",
+    "ok": false,
+    "status": "GET ReadTimeout"
+  },
+  {
+    "source": "IPTV-org public music channels worldwide",
     "channel": "Maidan (720p)",
     "category": "Dünya Kanalları / Müzik",
     "url": "https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8",
@@ -20788,8 +20908,8 @@
     "channel": "Marosvasarhelyi Radio Romania (576p)",
     "category": "Dünya Kanalları / Müzik",
     "url": "https://stream3.srr.ro/live/radio-muresm/playlist.m3u8",
-    "ok": true,
-    "status": "HEAD 200"
+    "ok": false,
+    "status": "GET 404"
   },
   {
     "source": "IPTV-org public music channels worldwide",
@@ -20988,8 +21108,8 @@
     "channel": "Metropolitana del Cuzco (768p)",
     "category": "Dünya Kanalları / Müzik",
     "url": "https://video1.earthcam.com/myearthcam/075ff02f78c35af55564cf3af3b3f750.flv/playlist.m3u8",
-    "ok": false,
-    "status": "GET 404"
+    "ok": true,
+    "status": "HEAD 200"
   },
   {
     "source": "IPTV-org public music channels worldwide",
@@ -21132,32 +21252,32 @@
     "channel": "MTV Biggest Pop (1080p)",
     "category": "Dünya Kanalları / Müzik",
     "url": "https://jmp2.uk/plu-5d14fd1a252d35decbc4080c.m3u8",
-    "ok": false,
-    "status": "GET 429"
+    "ok": true,
+    "status": "HEAD 200"
   },
   {
     "source": "IPTV-org public music channels worldwide",
     "channel": "MTV Biggest Pop BR (1080p)",
     "category": "Dünya Kanalları / Müzik",
     "url": "https://jmp2.uk/plu-6047fbdbbb776a0007e7f2ff.m3u8",
-    "ok": false,
-    "status": "GET 429"
+    "ok": true,
+    "status": "HEAD 200"
   },
   {
     "source": "IPTV-org public music channels worldwide",
     "channel": "MTV Biggest Pop CA (1080p)",
     "category": "Dünya Kanalları / Müzik",
     "url": "https://jmp2.uk/plu-65410176770cf1000866bf31.m3u8",
-    "ok": false,
-    "status": "GET 429"
+    "ok": true,
+    "status": "HEAD 200"
   },
   {
     "source": "IPTV-org public music channels worldwide",
     "channel": "MTV Biggest Pop LatAm (1080p)",
     "category": "Dünya Kanalları / Müzik",
     "url": "https://jmp2.uk/plu-6047fabfce6e8e00070bcc9f.m3u8",
-    "ok": false,
-    "status": "GET 429"
+    "ok": true,
+    "status": "HEAD 200"
   },
   {
     "source": "IPTV-org public music channels worldwide",
@@ -21172,16 +21292,16 @@
     "channel": "MTV Classic BR (720p)",
     "category": "Dünya Kanalları / Müzik",
     "url": "https://jmp2.uk/plu-66a01dcb8561260008b0a41d.m3u8",
-    "ok": false,
-    "status": "GET 429"
+    "ok": true,
+    "status": "HEAD 200"
   },
   {
     "source": "IPTV-org public music channels worldwide",
     "channel": "MTV Classic CA (720p)",
     "category": "Dünya Kanalları / Müzik",
     "url": "https://jmp2.uk/plu-654100b4bdf3cf0008aa49c7.m3u8",
-    "ok": false,
-    "status": "GET 429"
+    "ok": true,
+    "status": "HEAD 200"
   },
   {
     "source": "IPTV-org public music channels worldwide",
@@ -21869,7 +21989,7 @@
     "category": "Dünya Kanalları / Müzik",
     "url": "https://janus.xpbroadcasting.com:8443/hls/popworld.m3u8",
     "ok": true,
-    "status": "HEAD 200"
+    "status": "GET 200"
   },
   {
     "source": "IPTV-org public music channels worldwide",
@@ -21932,8 +22052,8 @@
     "channel": "Punjabi Music HD (720p)",
     "category": "Dünya Kanalları / Müzik",
     "url": "https://samitaorigin.tangotv.in/PUNJABIMUSICHD/SAMITAORIGIN/index.m3u8",
-    "ok": false,
-    "status": "GET 404"
+    "ok": true,
+    "status": "HEAD 200"
   },
   {
     "source": "IPTV-org public music channels worldwide",
@@ -22300,8 +22420,8 @@
     "channel": "Radio Romania Antena Satelor (720p) [Not 24/7]",
     "category": "Dünya Kanalları / Müzik",
     "url": "https://stream3.srr.ro/live/antenasatelor/chunklist_w1642210843.m3u8",
-    "ok": true,
-    "status": "HEAD 200"
+    "ok": false,
+    "status": "GET 404"
   },
   {
     "source": "IPTV-org public music channels worldwide",
@@ -22732,8 +22852,8 @@
     "channel": "Rumba TV (1080p)",
     "category": "Dünya Kanalları / Müzik",
     "url": "http://38.134.250.110:8000/play/a01p/index.m3u8",
-    "ok": true,
-    "status": "HEAD 200"
+    "ok": false,
+    "status": "GET 404"
   },
   {
     "source": "IPTV-org public music channels worldwide",
@@ -23820,8 +23940,8 @@
     "channel": "Traditional TV (1080p)",
     "category": "Dünya Kanalları / Müzik",
     "url": "http://83.103.149.75:8085/udp/239.30.0.9:4000",
-    "ok": true,
-    "status": "GET 200"
+    "ok": false,
+    "status": "GET 503"
   },
   {
     "source": "IPTV-org public music channels worldwide",
@@ -23829,7 +23949,7 @@
     "category": "Dünya Kanalları / Müzik",
     "url": "https://www.streaming507.net:19360/videotropiq/videotropiq.m3u8",
     "ok": true,
-    "status": "GET 200"
+    "status": "HEAD 200"
   },
   {
     "source": "IPTV-org public music channels worldwide",
@@ -24381,7 +24501,7 @@
     "category": "Dünya Kanalları / Müzik",
     "url": "https://janus.xpbroadcasting.com:8443/hls/xptv1.m3u8",
     "ok": true,
-    "status": "HEAD 200"
+    "status": "GET 200"
   },
   {
     "source": "IPTV-org public music channels worldwide",
@@ -24900,8 +25020,8 @@
     "channel": "Pro Business (720p)",
     "category": "Dünya Kanalları / Ekonomi",
     "url": "https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8",
-    "ok": true,
-    "status": "HEAD 200"
+    "ok": false,
+    "status": "GET 403"
   },
   {
     "source": "IPTV-org public business channels worldwide",
